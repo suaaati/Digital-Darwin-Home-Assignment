@@ -1,0 +1,22 @@
+          Vishwakarma Steel Traders Industries
+      Plot 116, Industrial Area, Kolhapur, Maharashtra
+GSTIN : 27DMRHD9102S1ZQ     State Code:  27
+
+              Tax Invoice / कर चालान
+
+Invoice No.: INV/VST/337     Dated : 10-06-2026
+Buyer's Order No. : PO-2026-0053
+Buyer / क्रेता: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+क्र.         विवरण                             HSN/SAC      Qty          दर (Rs)      Amount / राशि
+------------------------------------------------------------------------------
+1            Drive Shaft DS-41                 4010         24 pcs       4510.40      108249.60
+2            Horn Relay HR-12V                 8511         250 NOS      94.22        23555.00 
+------------------------------------------------------------------------------
+                              Taxable Value : 131804.60
+                              केंद्रीय कर (CGST) @ 6%: 7908.28
+                              SGST / राज्य कर @ 6%: 7908.28
+                              Total Amount / कुल राशि - 147621.15
+
+Certified that the particulars given above are true and correct.

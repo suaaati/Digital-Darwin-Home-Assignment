@@ -1,0 +1,24 @@
+TAX INVOICE - Orig1nal for Recipient
+==============================================================
+Supplier: Iyer Bearings & Co., Pune (Maharashtra)
+GSTIN/UIN - 27USGHV5511Q1ZX
+Statc C0de / राज्य कोड : 27
+
+Invoice No / चालान सं. - INV/IBC/534
+दिनांक: 21.06.2026
+Purchase Ordcr - PO-2026-0014
+8ill To: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+Sr         Particulars                     HSN        Quantity   Unit Pr1ce  Tax %      Amount   
+------------------------------------------------------------------------------
+1)         Leaf Spring LS-900              87088000   120        3302.75    18%        396330.00
+2)         Bush Kit BK-16                  8413       100 pcs    217.73     18%        21773.00 
+3          Ball Joint BJ-11                8708       10 Nos     471.72     18%        4717.20  
+------------------------------------------------------------------------------
+                              Taxab1e Value / कर योग्य मूल्य - 422820.20
+                              CGST / केंद्रीय कर @ 9%: 38053.82
+                              SGST @ 9%: 38053.82
+                              Total Amount / कुल राशि - 498927.84
+
+भुगतान शर्तें: 30 दिन | Subject to Pune jurisdiction

@@ -1,0 +1,26 @@
+TAX INVOICE
+==============================================================
+Supplier: VISHWAKARMA AUTO ELECTRICALS PVT. LTD., Pune (Maharashtra)
+GSTIN/UIN:  27XHEPT0465X1ZN
+State Code: 27
+
+चालान संख्या : INV/VAE/528
+Invoice Date / दिनांक - 18.11.2026
+Buyer's Order No. : PO-2026-0016
+Bill To: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+S.No       Description                     HSN/SAC    मात्रा     Unit Price  GST%       राशि     
+------------------------------------------------------------------------------
+1)         Tie Rod End TR-19               87083000   40         493.25     18%        19,730.00
+2          Oil Filter OF-12                8484       40 Nos     111.67     18%        4,466.80 
+3          Wiper Motor WM-14               7318       60 pcs     1341.04    18%        80,462.40
+4.         CV Joint Boot CV-7              8421       200        151.53     18%        30,306.00
+5          Engine Mount EM-3               4009       100 pcs    778.92     18%        77,892.00
+------------------------------------------------------------------------------
+                              Sub Total: 212,857.20
+                              केंद्रीय कर (CGST) @ 9%: 19,157.15
+                              SGST @ 9%: 19,157.15
+                              कुल योग:  251,171.50
+
+भुगतान शर्तें: 30 दिन | Subject to Pune jurisdiction

@@ -1,0 +1,22 @@
+          Sahyadri Forgings Pvt Ltd
+      Plot 85, Industrial Area, Bengaluru, Karnataka
+जीएसटीआईएन: 29LFGHH5710M1ZE     राज्य कोड : 29
+
+              TAX INVOICE - Original for Recipient
+
+चालान  संख्या - SFP/26-27/0683     Dated:  24-07-2026
+Purchase 0rder:  PO-2026-0032
+क्रेता  (Bill To): Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+Sr           Description                       HSN          Quantity     दर (Rs)      Tax %        Amount / राशि
+------------------------------------------------------------------------------
+1            Piston Ring Set PR-77             8409         200          897.45       18%          179,490.00
+2)           Wheel Bearing WB-6204             4010         50 pcs       321.19       18%          16,059.50
+3.           Spark Plug SP-9                   87083000     100          97.35        18%          9,735.00 
+------------------------------------------------------------------------------
+                              Taxable Value / कर योग्य मूल्य:  Rs. 205,284.50
+                              IGST / एकीकृत कर @ 18%: Rs. 36,951.21
+                              Grand Total / कुल योग - Rs. 242,235.71
+
+Payment terms: 45 days. E. & O.E.

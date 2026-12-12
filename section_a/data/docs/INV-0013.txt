@@ -1,0 +1,25 @@
+          LAXMI POLYMERS & CO.
+      Plot 186, Industrial Area, Pune, Maharashtra
+GSTIN : 27UTGCV4595T1ZH     State Code / राज्य कोड - 27
+
+              TAX INVOICE - Original for Recipient
+
+Invoice No / चालान सं. : LPC-00410     दिनांक: 26-09-2026
+Purchase Order:  PO-2026-0012
+Consignee: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+Sr          Item / विवरण                     HSN         Qty         दर (Rs)     Tax %       राशि     
+------------------------------------------------------------------------------
+1           Spark Plug SP-9                  8409        100 NOS     97.39       18%         9,739.00 
+2)          Fuel Injector FI-4               8482        100         2773.21     18%         277,321.00
+3.          Air Filter AF-30                 7318        80 pcs      230.32      18%         18,425.60
+4)          Disc Rotor DR-260                8511        120 NOS     1472.31     18%         176,677.20
+5)          Alternator Belt AB-66            8484        24 Nos      296.35      18%         7,112.40 
+------------------------------------------------------------------------------
+                              कर योग्य मूल्य: Rs. 489,275.20
+                              CGST / केंद्रीय कर @ 9%: Rs. 44,034.77
+                              SGST @ 9%: Rs. 44,034.77
+                              Grand Total:  Rs. 577,344.74
+
+Certified that the particulars given above are true and correct.

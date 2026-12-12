@@ -1,0 +1,21 @@
+          CHOWDHURY AUTO ELECTRICALS PVT. LTD.
+      Plot 6, Industrial Area, Vadodara, Gujarat
+GST No. / जीएसटी नं. - 24VHXCT6539B1Z1     राज्य कोड: 24
+
+              TAX INVOICE
+
+Invoice No. : INV/CAE/640     Invoice Date / दिनांक:  22-11-2026
+Buyer's Order No.:  PO 2026 0036
+क्रेता (Bill To): Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+क्र.         Particulars                       HSN          Qty / मात्रा    Unit Price    GST%         राशि     
+------------------------------------------------------------------------------
+1            Alternator Belt AB-66             87083000     100 Nos      315.53       18%          31553.00 
+2            Wheel Bearing WB-6204             84212300     250 NOS      336.72       18%          84180.00 
+------------------------------------------------------------------------------
+                              कर योग्य मूल्य:  115733.00
+                              IGST @ 18%: 20831.94
+                              Grand Total:  136564.94
+
+Payment terms: 45 days. E. & O.E.

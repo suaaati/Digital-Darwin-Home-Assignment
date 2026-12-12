@@ -1,0 +1,25 @@
+कर चालान (TAX INVOICE)
+==============================================================
+Supplier / आपूर्तिकर्ता: KONKAN STEEL TRADERS & CO., Vadodara (Gujarat)
+GSTIN - 24LKZCK6826L1ZS
+State  Code:  24
+
+चालान संख्या : KST/26-27/0347
+दिनांक: 27/11/2026
+PO Ref / क्रय आदेश सं.:  PO-2026-0045
+Cons1gnee: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+S.No       विवरण                           HSN/SAC    Qty        Rate       Tax %      राशि     
+------------------------------------------------------------------------------
+1.         Engine Mount EM-3               87083000   40 pcs     774.47     18%        30978.80 
+2          Horn Relay HR-12V               8409       120 pcs    89.33      18%        10719.60 
+3          Piston Ring Set PR-77           87088000   40 pcs     828.42     18%        33136.80 
+4)         Disc Rotor DR-260               87083000   10 Nos     1351.08    18%        13510.80 
+5)         Leaf Spring LS-900              8421       100 Nos    3321.23    18%        332123.00
+------------------------------------------------------------------------------
+                              Sub Total - 420469.00
+                              IGST  / एकीकृत कर @ 18%: 75684.42
+                              Inv01ce Total (INR) : 496153.42
+
+Payment terms: 45 days. E. & O.E.

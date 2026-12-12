@@ -1,0 +1,21 @@
+          ARIHANT POLYMERS & CO.
+      Plot 111, Industrial Area, Hyderabad, Telangana
+GSTIN/UIN : 36AAJHP4322L1ZX     Stote Code / राज्य कोड - 36
+
+              TAX INVOlCE
+
+चालान संख्या: APC/26-27/0154     Dated - 2026-08-01
+PO No.: PO-2026-0010
+क्रेता (Bill To): Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+Sr          Description                      HSN         मात्रा      दर (Rs)     Amount / राशि
+------------------------------------------------------------------------------
+1           Hex Bolt M10x40 (box 100)        8409        150 NOS     388.84      58326.00 
+2           Brake Drum BD-280                8421        150 NOS     1803.49     270523.50
+------------------------------------------------------------------------------
+                              Taxable Value : 328849.50
+                              एकीकृत कर (IGST) @ 28%: 92077.86
+                              Invoice  Total (INR) : 420927.36
+
+Certified that the particulars given above are true and correct.

@@ -1,0 +1,23 @@
+          REDDY PRECISION WORKS INDUSTRIES
+      Plot 205, Industrial Area, Rajkot, Gujarat
+GSTIN : 24EFACS0032M1ZB     State Code : 24
+
+              कर चालान (TAX INVOICE)
+
+Invoice No.:  RPW/26-27/0461     Invoice  Date / दिनांक : 15/10/2026
+Purchase Order:  PO/2026/0035
+8ill To: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+क्र.         विवरण                             HSN/SAC      Qty / मात्रा    दर (Rs)      राशि     
+------------------------------------------------------------------------------
+1            Tie Rod End TR-19                 87088000     200 Nos      481.96       96392.00 
+2.           Horn Relay HR-12V                 8482         100          90.41        9041.00  
+3            Engine Mount EM-3                 87088000     100 Nos      813.08       81308.00 
+4)           Timing Belt TB-102                8413         10 NOS       659.45       6594.50  
+------------------------------------------------------------------------------
+                              कर योग्य मूल्य: 193335.50
+                              IGST @ 18%: 34800.39
+                              Grand Total / कुल योग : 228135.89
+
+Payment terms: 45 days. E. & O.E.

@@ -1,0 +1,22 @@
+          Vishwakarma Steel Traders Industries
+      Plot 116, Industrial Area, Aurangabad, Maharashtra
+GSTIN:  27DMRHD9102S1ZQ     राज्य कोड:  27
+
+              कर चालान (TAX INVOICE)
+
+Invoice No. : VST-00341     दिनांक - 26.11.2026
+PO Ref / क्रय आदेश सं. - PO 2026 0055
+Buyer / क्रेता: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+Sr           Item / विवरण                      HSN/SAC      मात्रा       Unit Price    Amount / राशि
+------------------------------------------------------------------------------
+1            CV Joint Boot CV-7                8708         50 Nos       150.07       7503.50  
+2)           Gasket Kit GK-21                  8409         60 Nos       414.89       24893.40 
+------------------------------------------------------------------------------
+                              कर योग्य मूल्य - 32396.90
+                              CGST / केंद्रीय कर @ 14%: 4535.56
+                              SGST @ 14%: 4535.56
+                              Total Amount / कुल राशि : 41468.03
+
+भुगतान शर्तें: 30 दिन | Subject to Aurangabad jurisdiction

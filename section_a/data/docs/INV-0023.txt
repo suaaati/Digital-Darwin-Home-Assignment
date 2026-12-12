@@ -1,0 +1,25 @@
+          VISHWAKARMA AUTO ELECTRICALS PVT. LTD.
+      Plot 61, Industrial Area, Pune, Maharashtra
+GSTIN - 27XHEPT0465X1ZN     State Code / राज्य कोड:  27
+
+              TAX INVOICE - Original for Recipient
+
+चालान संख्या: VAE/26-27/0537     Invoice Date / दिनांक - 07/05/2026
+PO No. : PO/2026/0022
+Buyer / क्रेता: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+S.No         Itcm / विवरण                      HSN/SAC      Qty  / मात्रा    Unit Price    GST%         Amount   
+------------------------------------------------------------------------------
+1)           Hex Bolt M10x40 (box 100)         4010         40           401.53       18%          16,061.20
+2)           Engine Mount EM-3                 8421         80 pcs       767.20       18%          61,376.00
+3.           Drive Shaft DS-41                 8511         250 NOS      4181.54      18%          1,045,385.00
+4.           Silencer Clamp SC-50              87088000     10           67.74        18%          677.40   
+5)           Gasket Kit GK-21                  84212300     40           384.22       18%          15,368.80
+------------------------------------------------------------------------------
+                              Sub Total: 1,138,868.40
+                              CGST / केंद्रीय कर @ 9%: 102,498.16
+                              राज्य कर (SGST) @ 9%: 102,498.16
+                              कुल योग - 1,343,864.71
+
+Goods once sold will not be taken back.  Authorised Signatory

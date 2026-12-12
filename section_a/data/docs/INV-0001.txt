@@ -1,0 +1,23 @@
+कर चालान (TAX INVOICE)
+==============================================================
+5upplier / आपूर्तिकर्ता: SAHYADRI STEEL TRADERS LLP, Chennai (Tamil Nadu)
+G5TIN:  33CCRFJ3703F1ZD
+Stote Code / राज्य कोड: 33
+
+चालान संख्या:  INV/SST/140
+Dote: 07.11.2026
+Buyer's Order No. - PO-2026-0001
+Bill To: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+Sr         Dcscription                     HSN        मात्रा     Un1t Price  Amount   
+------------------------------------------------------------------------------
+1)         Ball Joint BJ-11                8409       50 NOS     494.35     24,717.50
+2)         Air Filter AF-30                87083000   40 NOS     209.04     8,361.60 
+3.         CV Joint Boot CV-7              87088000   120        169.22     20,306.40
+------------------------------------------------------------------------------
+                              Sub Total: Rs. 53,385.50
+                              IGST / एकीकृत कर @ 18%: Rs. 9,609.39
+                              कुल योग - Rs. 62,994.89
+
+Goods once sold will not be taken back.  Authorised Signatory

@@ -1,0 +1,24 @@
+          SAHYADRI STEEL TRADERS LLP
+      Plot 61, Industrial Area, Hosur, Tamil Nadu
+जीएसटीआईएन : 33CCRFJ3703F1ZD     State Code: 33
+
+              TAX INVOICE - Original for Recipient
+
+Invoice No. : SST/26-27/0151     Date : 06/08/2026
+PO No.:  PO-2026-0020
+Consignee: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+क्र.         विवरण                             HSN          मात्रा       Rate         Amount / राशि
+------------------------------------------------------------------------------
+1.           Timing Belt TB-102                8484         20 Nos       605.79       12,115.80
+2            Thermostat Valve TV-82            8482         24 Nos       332.96       7,991.04 
+3            Leaf Spring LS-900                8409         200 pcs      3201.18      640,236.00
+4.           CV Joint Boot CV-7                4010         40 Nos       154.90       6,196.00 
+5)           Fuel Pump FP-310                  84212300     50 Nos       2281.72      114,086.00
+------------------------------------------------------------------------------
+                              Taxable Value - 780,624.84
+                              एकीकृत कर (IGST) @ 12%: 93,674.98
+                              Total Amount / कुल राशि: 874,299.82
+
+Payment terms: 45 days. E. & O.E.

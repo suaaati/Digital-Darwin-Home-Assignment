@@ -1,0 +1,25 @@
+          GANESH AUTO ELECTRICALS & CO.
+      Plot 138, Industrial Area, Kolhapur, Maharashtra
+GSTIN: 27HMXHU5654C1ZN     State C0de: 27
+
+              TAX INV0ICE - Original for Recipient
+
+Inv0ice No / चालान सं.:  GAE-00460     Invoice Date / दिनांक:  18/07/2026
+Buyer's Order No.:  PO 2026 0049
+Consignee: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+क्र.         Description                       HSN/SAC      मात्रा       Rate  / दर    GST%         Arnount  
+------------------------------------------------------------------------------
+1)           Horn Relay HR-12V                 87083000     24 Nos       94.21        28%          2261.04  
+2            Spark Plug SP-9                   87088000     80 NOS       107.50       28%          8600.00  
+3.           Ball Joint BJ-11                  8409         200 NOS      482.60       28%          96520.00 
+4            Alternator Belt AB-66             8511         20           298.54       28%          5970.80  
+5.           Head Lamp Assy HL-2               8708         150          1946.94      28%          292041.00
+------------------------------------------------------------------------------
+                              Taxoble Value / कर योग्य मूल्य: 405392.84
+                              केंद्रीय कर (CGST) @ 14%: 56755.00
+                              SGST / राज्य कर @ 14%: 56755.00
+                              Grand  Total / कुल योग : 518902.84
+
+Certified that the particulars given above are true and correct.

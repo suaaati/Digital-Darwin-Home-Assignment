@@ -1,0 +1,22 @@
+          Verma Polymers Enterprises
+      Plot 35, Industrial Area, Nashik, Maharashtra
+GSTIN/UIN:  27EMPHN3920P1ZP     State Code:  27
+
+              TAX  INVOICE - Original for Recipicnt
+
+Invoice No / चालान सं. - INV/VPE/80     Invoice Date / दिनांक : 01-07-2026
+Buyer's 0rder No.: PO-2026-0043
+Buyer / क्रेता: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+क्र.        विवरण                            HSN/SAC     मात्रा      दर (Rs)     Amount / राशि
+------------------------------------------------------------------------------
+1)          Drive Shaft DS-41                84212300    40 Nos      4146.89     165,875.60
+2)          Air Filter AF-30                 87088000    20 Nos      210.03      4,200.60 
+------------------------------------------------------------------------------
+                              Toxable  Value:  170,076.20
+                              CGST / केंद्रीय कर @ 9%: 15,306.86
+                              SGST  / राज्य कर @ 9%: 15,306.86
+                              Invoice Total (INR) - 200,689.92
+
+Goods once sold will not be taken back.  Authorised Signatory

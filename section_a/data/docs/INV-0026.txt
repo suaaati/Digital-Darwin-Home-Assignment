@@ -1,0 +1,25 @@
+TAX  INVOICE
+==============================================================
+From: Chowdhury Auto Electricals Pvt. Ltd., Rajkot (Gujarat)
+GSTIN/UIN : 24VHXCT6539B1Z1
+5tate Code / राज्य कोड:  24
+
+चालान संख्या : INV/CAE/636
+Datc:  08.08.2026
+क्रय  आदेश संख्या : PO-2026-0025
+क्रेता (Bill To): Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+क्र.      | विवरण                          | HSN/SAC   | मात्रा    | Rate      | Am0unt   
+------------------------------------------------------------------------------
+1.        | Piston Ring Set PR-77          | 8409      | 120 Nos   | 828.28    | 99,393.60
+2)        | Steering Rack Boot SR-5        | 7318      | 20 pcs    | 254.32    | 5,086.40 
+3.        | Ball Joint BJ-11               | 87083000  | 24 Nos    | 456.77    | 10,962.48
+4)        | Oil Filter OF-12               | 8511      | 24 Nos    | 108.77    | 2,610.48 
+5.        | Shock Absorber SA-45           | 8413      | 50 Nos    | 1600.83   | 80,041.50
+------------------------------------------------------------------------------
+    Sub Total: Rs. 198,094.46
+    एकीकृत कर (IGST) @ 18%: Rs. 35,657.00
+    Invoice Total (INR): Rs. 233,751.46
+
+Payment terms: 45 days. E. & O.E.

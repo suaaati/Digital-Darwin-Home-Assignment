@@ -1,0 +1,24 @@
+          SAHYADRI 5TEEL TRADERS LLP
+      Plot 212, Industrial Area, Coimbatore, Tamil Nadu
+GSTIN/UIN: 33CCRFJ3703F1ZD     State Code / राज्य कोड:  33
+
+              कर चालान (TAX INVOICE)
+
+Inv.  No - 0153/2026-27     Invoice Date / दिनांक: 06-05-2026
+PO  No.:  PO-2026-0050
+81l1  To: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+क्र.         विवरण                             HSN/SAC      मात्रा       Rate  / दर    Amount   
+------------------------------------------------------------------------------
+1.           Engine Mount EM-3                 8484         100          726.13       72,613.00
+2)           Drive Shaft DS-41                 8484         80 Nos       4140.04      331,203.20
+3            Fuel Pump FP-310                  7318         60 pcs       2372.99      142,379.40
+4.           Spark Plug SP-9                   8708         40 Nos       88.84        3,553.60 
+5            Sh0ck Absorber SA-45              8511         250 pcs      1668.00      417,000.00
+------------------------------------------------------------------------------
+                              Sub Total : Rs. 966,749.20
+                              IGST @ 18%: Rs. 174,014.86
+                              Total Amount / कुल राशि:  Rs. 1,140,764.06
+
+Goods once sold will not be taken back.  Authorised Signatory

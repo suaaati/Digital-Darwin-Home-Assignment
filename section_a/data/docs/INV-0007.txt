@@ -1,0 +1,22 @@
+          SAHYADRI STEEL TRADERS LLP
+      Plot 53, Industrial Area, Chennai, Tamil Nadu
+GSTIN/UIN : 33CCRFJ3703F1ZD     State Code / राज्य कोड : 33
+
+              Tax Invoice / कर चालान
+
+Invoice No / चालान सं.: SST-00146     Invoice Date / दिनांक - 01.11.2026
+क्रय आदेश संख्या : PO 2026 0006
+Buyer / क्रेता: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+S.No         Particulars                       HSN          Quantity     Rate         GST%         राशि     
+------------------------------------------------------------------------------
+1)           CV Joint Boot CV-7                4010         100 pcs      157.48       18%          15,748.00
+2.           Wheel Bearing WB-6204             8413         10 pcs       364.57       18%          3,645.70 
+3            Steering Rack Boot SR-5           8484         120          256.55       18%          30,786.00
+------------------------------------------------------------------------------
+                              कर योग्य मूल्य:  Rs. 50,179.70
+                              IGST @ 18%: Rs. 9,032.35
+                              Grand Total:  Rs. 59,212.05
+
+Payment terms: 45 days. E. & O.E.

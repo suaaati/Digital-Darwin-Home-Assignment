@@ -1,0 +1,24 @@
+          Vishwakarma Fasteners & Co.
+      Plot 65, Industrial Area, Pune, Maharashtra
+GST No. / जीएसटी नं.:  27KLFFJ1030A1Z9     5tate Code: 27
+
+              TAX INVOICE
+
+Invoice No.: 0314/2026-27     Date: 09/10/2026
+Purchase Order: PO-2026-0046
+Buyer  / क्रेता: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+S.No         Item / विवरण                      HSN          Quantity     दर  (Rs)     कर %         राशि     
+------------------------------------------------------------------------------
+1            Clutch Plate CP-180               8482         20 Nos       1344.67      12%          26893.40 
+2.           Steering Rack Boot SR-5           87088000     80 Nos       260.53       12%          20842.40 
+3            Hex Bolt M10x40 (box 100)         8484         120          397.41       12%          47689.20 
+4            Timing Belt TB-102                87083000     48 pcs       603.81       12%          28982.88 
+------------------------------------------------------------------------------
+                              Taxablc Va1ue / कर योग्य मूल्य: 124407.88
+                              केंद्रीय  कर (CGST) @ 6%: 7464.48
+                              SGST / राज्य कर @ 6%: 7464.48
+                              Grand Total: 139336.83
+
+Payment terms: 45 days. E. & O.E.

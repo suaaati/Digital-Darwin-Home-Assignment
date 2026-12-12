@@ -1,0 +1,23 @@
+Tax Invoice / कर चालान
+==============================================================
+Supplier: IYER POLYMERS INDUSTRIES, Bengaluru (Karnataka)
+GST No. / जीएसटी नं. - 29CMKPT2526V1ZT
+State Code / राज्य कोड : 29
+
+Invoice No / चालान सं. - IPI/26-27/0687
+Dated: 17.11.2026
+Buyer's Order No.:  PO-2026-0034
+Buyer / क्रेता: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+S.No       विवरण                           HSN/SAC    Quantity   Rate / दर  Amount / राशि
+------------------------------------------------------------------------------
+1)         Silencer Clamp SC-50            8409       80 pcs     61.86      4948.80  
+2          Oil Filter OF-12                84212300   40 Nos     110.26     4410.40  
+------------------------------------------------------------------------------
+                              Taxable Value - 9359.20
+                              CGST / केंद्रीय कर @ 9%: 842.33
+                              SGST @ 9%: 842.33
+                              Grand Total - 11043.86
+
+Certified that the particulars given above are true and correct.

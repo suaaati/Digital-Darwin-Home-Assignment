@@ -1,0 +1,21 @@
+          CHOWDHURY AUTO ELECTRICALS PVT. LTD.
+      Plot 165, Industrial Area, Ahmedabad, Gujarat
+GSTIN/UIN: 24VHXCT6539B1Z1     राज्य कोड:  24
+
+              कर चालान (TAX INVOICE)
+
+Invoice  No.: INV/CAE/640     दिनांक:  22.11.2026
+PO Ref / क्रय आदेश सं. : PO 2026 0036
+Consignee: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+क्र.        Item / विवरण                     HSN/SAC     Qty         Rate        कर %        Amount   
+------------------------------------------------------------------------------
+1           Alternator Belt AB-66            87083000    100 pcs     315.53      18%         31,553.00
+2)          Wheel Bearing WB-6204            84212300    250 Nos     336.72      18%         84,180.00
+------------------------------------------------------------------------------
+                              कर योग्य मूल्य - Rs. 115,733.00
+                              IGST @ 18%: Rs. 20,831.94
+                              कुल योग : Rs. 136,564.94
+
+Certified that the particulars given above are true and correct.

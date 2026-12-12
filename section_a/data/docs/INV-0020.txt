@@ -1,0 +1,25 @@
+TAX INVOICE - Original for Recipient
+==============================================================
+From: ANNAPURNA PRECISION WORKS & CO., Rajkot (Gujarat)
+GSTIN:  24ACQFP8930X1ZT
+State Code / राज्य कोड: 24
+
+Bill No / बिल नं. : APW/26-27/0676
+Dated: 23/07/2026
+PO Ref / क्रय आदेश सं. : PO-2026-0019
+Consignee: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+क्र.       Description                     HSN/SAC    Quantity   Rate       Tax %      राशि     
+------------------------------------------------------------------------------
+1)         Ball Joint BJ-11                8511       60 pcs     437.77     18%        26,266.20
+2)         Brake Pad Set BP-220            4010       20 NOS     450.91     18%        9,018.20 
+3.         Wiper Motor WM-14               8482       50         1414.13    18%        70,706.50
+4          Disc Rotor DR-260               8409       100 pcs    1406.09    18%        140,609.00
+5.         Air Filter AF-30                8421       50 pcs     222.84     18%        11,142.00
+------------------------------------------------------------------------------
+                              Taxable Value / कर योग्य मूल्य : Rs. 257,741.90
+                              एकीकृत कर (IGST) @ 18%: Rs. 46,393.54
+                              Grand Total: Rs. 304,135.44
+
+Goods once sold will not be taken back.  Authorised Signatory

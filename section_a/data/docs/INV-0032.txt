@@ -1,0 +1,26 @@
+TAX INVOICE - Original for Rccipient
+==============================================================
+Supplier / आपूर्तिकर्ता: Ganesh Auto Electricals & Co., Aurangabad (Maharashtra)
+GST No. / जीएसटी नं.: 27HMXHU5654C1ZN
+राज्य कोड : 27
+
+Bill No / बिल नं.:  GAE/26-27/0458
+Invoice Date / दिनांक:  15/07/2026
+~ ~
+Buyer's Order No. : PO/2026/0031
+Bill To: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+S.No       Descript1on                     HSN        Qty  / मात्रा  Rate       राशि     
+------------------------------------------------------------------------------
+1)         Head Lamp Assy HL-2             8482       250        1786.95    446737.50
+2.         Engine Mount EM-3               87088000   20         735.08     14701.60 
+3          Wheel Bearing WB-6204           84212300   80 NOS     325.22     26017.60 
+4.         Spark Plug SP-9                 84212300   80 Nos     89.50      7160.00  
+5          Fuel Pump FP-310                8409       10 Nos     2407.43    24074.30 
+------------------------------------------------------------------------------
+                              Taxable Value / कर योग्य मूल्य - 518691.00
+                              IGST / एकीकृत कर @ 18%: 93364.38
+                              कुल योग : 612055.38
+
+Payment terms: 45 days. E. & O.E.

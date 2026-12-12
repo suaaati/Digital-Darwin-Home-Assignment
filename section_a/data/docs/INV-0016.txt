@@ -1,0 +1,22 @@
+          NARMADA FASTENERS ENTERPRISES
+      Plot 117, Industrial Area, Kolhapur, Maharashtra
+GST No. / जीएसटी नं. - 27TEDFD7144F1ZU     राज्य कोड - 27
+
+              TAX INVOICE
+
+Invoice No. - 0488/2026-27     Dated - 08.05.2026
+Buyer's 0rder No. : PO/2026/0015
+Consignec: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+क्र.        विवरण                            HSN/SAC     Qty         दर  (Rs)    Tax %       राशि     
+------------------------------------------------------------------------------
+1           Radiator Hose RH-8               4010        100 Nos     189.33      12%         18,933.00
+2)          Engine Mount EM-3                8708        20 NOS      811.65      12%         16,233.00
+------------------------------------------------------------------------------
+                              Sub Total: 35,166.00
+                              CGST @ 6%: 2,109.96
+                              SG5T @ 6%: 2,109.96
+                              Invoice Total (INR):  39,385.92
+
+Payment terms: 45 days. E. & O.E.

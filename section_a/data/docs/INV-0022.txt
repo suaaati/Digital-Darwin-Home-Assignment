@@ -1,0 +1,23 @@
+TAX INVOICE
+==============================================================
+Supplier: NARMADA CASTINGS & CO., Bengaluru (Karnataka)
+जीएसटीआईएन : 29FZSCF5155T1ZU
+राज्य कोड - 29
+
+Bill No / बिल नं.: INV/NCC/678
+Dated - 17-10-2026
+PO No.:  PO/2026/0021
+क्रेता (Bill To): Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+Sr        | विवरण                          | HSN       | मात्रा    | Rate / दर | Tax %     | Amount / राशि
+------------------------------------------------------------------------------
+1         | Wiper Motor WM-14              | 8482      | 10 NOS    | 1339.33   | 12%       | 13393.30 
+2)        | Hex Bolt M10x40 (box 100)      | 8511      | 250 Nos   | 386.80    | 12%       | 96700.00 
+3)        | Ball Joint BJ-11               | 84212300  | 150 NOS   | 433.27    | 12%       | 64990.50 
+------------------------------------------------------------------------------
+    Taxable  Value : 175083.80
+    lGST / एकीकृत कर @ 12%: 21010.06
+    Invoice  Total (INR) : 196093.86
+
+Goods once sold will not be taken back.  Authorised Signatory

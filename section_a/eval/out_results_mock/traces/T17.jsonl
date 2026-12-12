@@ -1,0 +1,2 @@
+{"step": 1, "agent": "orchestrator", "event": "plan", "tool": null, "args": {"request": "Is it okay to pay this one?"}, "status": "ok", "latency_ms": 0.1, "detail": {"intent": "clarify", "question": "Which invoice do you mean? Please share the invoice id, or the vendor name and invoice number.", "plan": []}}
+{"step": 2, "agent": "orchestrator", "event": "final", "tool": null, "args": null, "status": "needs_clarification", "latency_ms": 0.0, "detail": "Which invoice do you mean? Please share the invoice id, or the vendor name and invoice number."}

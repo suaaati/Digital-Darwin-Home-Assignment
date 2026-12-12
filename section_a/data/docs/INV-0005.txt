@@ -1,0 +1,23 @@
+          Tirupat1 Springs & Co.
+      Plot 207, Industrial Area, Hosur, Tamil Nadu
+GST No. / जीएसटी नं. - 33DSSFD3511H1ZP     राज्य कोड: 33
+
+              कर चालान (TAX INVOICE)
+
+चालान संख्या : INV/TSC/570     Invoice Date / दिनांक:  18-06-2026
+Buyer's  Order No.: PO-2026-0004
+. .  ,
+Bill To: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+Sr           Itern / विवरण                     HSN/SAC      Qty          Un1t Price    राशि     
+------------------------------------------------------------------------------
+1            Fuel Injector FI-4                8511         80 NOS       2772.36      221788.80
+2)           Shock Absorber SA-45              87088000     150 Nos      1607.90      241185.00
+3.           Thermostat Valve TV-82            87088000     10 Nos       374.70       3747.00  
+------------------------------------------------------------------------------
+                              Taxable Value / कर योग्य मूल्य: 466720.80
+                              IGST @ 28%: 130681.82
+                              lnvoice Total (INR): 597402.62
+
+Certified that the particulars given above are true and correct.

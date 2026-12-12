@@ -1,0 +1,24 @@
+Tax  Invoice / कर चालान
+==============================================================
+Supplier  / आपूर्तिकर्ता: SHREE SAI BEARINGS INDUSTRIES, Kolkata (West Bengal)
+GST No. / जीएसटी नं. : 19MQWHT7767X1ZS
+State C0de / राज्य कोड: 19
+
+Bill No / बिल नं. - 0085/2026-27
+lnvoice Date / दिनांक : 20.07.2026
+क्रय आदेश संख्या: PO 2026 0054
+Buyer / क्रेता: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+Sr         Item / विवरण                    HSN        मात्रा     Rate       कर  %      राशि     
+------------------------------------------------------------------------------
+1          Radiator Hose RH-8              8484       100 pcs    174.35     28%        17435.00 
+2)         CV Joint Boot CV-7              8413       20 Nos     152.29     28%        3045.80  
+3          Wheel Bearing WB-6204           4010       24 pcs     349.39     28%        8385.36  
+4          Shock Absorber SA-45            8511       200 NOS    1603.77    28%        320754.00
+------------------------------------------------------------------------------
+                              Sub  Total : 349620.16
+                              IGST @ 28%: 97893.64
+                              Total Amount / कुल राशि - 447513.80
+
+Goods once sold will not be taken back.  Authorised Signatory

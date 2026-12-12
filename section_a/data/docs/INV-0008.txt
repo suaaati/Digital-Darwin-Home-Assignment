@@ -1,0 +1,24 @@
+          Vishwakarma  Auto Electricals & Co.
+      Plot 3, Industrial Area, Indore, Madhya Pradesh
+GST  No. / जीएसटी नं.: 23GVQHX1956ZE     State  Code - 23
+
+              TAX lNVOICE
+
+Invoice No / चालान सं.:  0211/2026-27     Dated: 2026-11-28
+Buyer's Order No. : PO/2026/0007
+क्रेता  (Bill To): Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+~ ~
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+S.No         विवरण                             HSN/SAC      Quantity     Unit Price    GST%         Amount  / राशि
+------------------------------------------------------------------------------
+1            Disc Rotor DR-260                 84212300     60 pcs       1492.00      18%          89,520.00
+2)           Thermostat Valve TV-82            8413         24           362.30       18%          8,695.20 
+3)           Leaf Spring LS-900                4010         20 NOS       3151.64      18%          63,032.80
+4.           Bush Kit BK-16                    84212300     80 Nos       229.14       18%          18,331.20
+------------------------------------------------------------------------------
+                              Taxable Value / कर योग्य मूल्य: 179,579.20
+                              IGST / एकीकृत कर @ 18%: 32,324.26
+                              Grond Totol / कुल योग : 211,903.46
+
+Certified that the particulars given above are true and correct.

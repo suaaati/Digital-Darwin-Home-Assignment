@@ -1,0 +1,23 @@
+          GUPTA ENGlNEERING PVT. LTD.
+      Plot 146, Industrial Area, Pune, Maharashtra
+GSTIN/UIN:  27PJPCB1580H1ZJ     State  Code / राज्य कोड : 27
+
+              TAX  lNVOICE - Original for Recip1ent
+
+Bill No / बिल नं.: GEP/26-27/0086     lnvoice Date / दिनांक - 12.06.2026
+Buyer's Order No. - PO-2026-0051
+क्रेता (Bill To): Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+Sr          Particulars                      HSN/SAC     Qty         दर (Rs)     GST%        Arnount  
+------------------------------------------------------------------------------
+1)          T1ming Belt TB-102               84212300    60          596.25      28%         35,775.00
+2           Ball Joint BJ-11                 87083000    10          472.04      28%         4,720.40 
+3.          Gaskct Kit GK-21                 8511        120         416.20      28%         49,944.00
+------------------------------------------------------------------------------
+                              कर योग्य मूल्य - Rs. 90,439.40
+                              CGST / केंद्रीय कर @ 14%: Rs. 12,661.52
+                              SGST / राज्य कर @ 14%: Rs. 12,661.52
+                              Grand Total : Rs. 115,762.43
+
+Payment terms: 45 days. E. & O.E.

@@ -1,0 +1,23 @@
+          VISHWAKARMA FASTENERS INDUSTRIES
+      Plot 34, Industrial Area, Kolhapur, Maharashtra
+GST No. / जीएसटी नं. : 27UATFG9189B1Z9     राज्य कोड : 27
+
+              TAX INVOICE - Original for Recipient
+
+Bill No / बिल नं. : VFI-00244     Dated : 06.11.2026
+Purchase Order - PO-2026-0038
+Bill To: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+क्र.         विवरण                             HSN/SAC      Qty          Rate / दर    GST%         राशि     
+------------------------------------------------------------------------------
+1            Engine Mount EM-3                 7318         250 Nos      771.77       18%          192942.50
+2            Tie Rod End TR-19                 8409         50           558.07       18%          27903.50 
+3)           Horn Relay HR-12V                 87088000     250 Nos      91.83        18%          22957.50 
+------------------------------------------------------------------------------
+                              Sub Total:  243803.50
+                              CGST / केंद्रीय कर @ 9%: 21942.32
+                              SGST / राज्य कर @ 9%: 21942.32
+                              Total Amount / कुल राशि: 287688.13
+
+Certified that the particulars given above are true and correct.

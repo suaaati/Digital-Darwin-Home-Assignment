@@ -1,0 +1,24 @@
+          BALAJI TOOLS & DIES PVT. LTD.
+      Plot 32, Industrial Area, Faridabad, Haryana
+GST No. / जीएसटी नं.: 06EWUCF9060B1Z4     राज्य कोड: 06
+
+              Tax Invoice / कर चालान
+
+Invoice No / चालान सं.:  BTD/26-27/0201     Invo1ce Date / दिनांक : 08.09.2026
+PO No. - PO 2026 0023
+Bill  To: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+S.No         Item / विवरण                      HSN/SAC      मात्रा       Rate / दर    GST%         राशि     
+------------------------------------------------------------------------------
+1)           Ball Joint BJ-11                  8413         60 NOS       461.74       18%          27,704.40
+2.           Head Lamp Assy HL-2               87083000     10 NOS       1832.73      18%          18,327.30
+3.           Drive Shaft DS-41                 84212300     20 pcs       4003.83      18%          80,076.60
+4)           Air Filter AF-30                  7318         200          224.00       18%          44,800.00
+------------------------------------------------------------------------------
+                              Sub T0tal: 170,908.30
+                              केंद्रीय कर (CGST) @ 9%: 15,381.74
+                              SGST @ 9%: 15,381.74
+                              Invoice  Total (INR):  201,671.79
+
+Goods once sold will not be taken back.  Authorised Signatory

@@ -1,0 +1,27 @@
+TAX INV0ICE
+==============================================================
+Supplier  / आपूर्तिकर्ता: PATEL BEARINGS PVT LTD, Nashik (Maharashtra)
+GSTIN: 27SMVFA6959U1ZR
+राज्य कोड:  27
+
+Invoice  No / चालान सं. : 0643/2026-27
+Invoice  Date / दिनांक: 2026-09-08
+Purchase Ordcr:  PO-2026-0057
+~ ~
+Bi1l To: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+क्र.      | Item  / विवरण                  | HSN       | Quantity  | Rate      | Amount   
+------------------------------------------------------------------------------
+1         | Hex Bolt M10x40 (box 100)      | 4009      | 120 NOS   | 388.72    | 46,646.40
+2)        | CV Joint Boot CV-7             | 8511      | 80 NOS    | 156.28    | 12,502.40
+3)        | Silencer Clamp SC-50           | 8421      | 80 pcs    | 62.50     | 5,000.00 
+4         | Brake Pad Set BP-220           | 7318      | 120 NOS   | 471.51    | 56,581.20
+5.        | Alternator Belt AB-66          | 8421      | 120       | 276.93    | 33,231.60
+------------------------------------------------------------------------------
+    Taxable Volue:  Rs. 153,961.60
+    CGST @ 6%: Rs. 9,237.70
+    SGST / राज्य कर @ 6%: Rs. 9,237.70
+    Grand Total / कुल योग:  Rs. 172,436.99
+
+भुगतान शर्तें: 30 दिन | Subject to Nashik jurisdiction

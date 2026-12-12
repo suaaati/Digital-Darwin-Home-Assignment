@@ -1,0 +1,25 @@
+TAX INVOICE - Original for Recipient
+==============================================================
+From: SHIVAM PRECISI0N WORKS LLP, Coimbatore (Tamil Nadu)
+GSTIN: 33ZCNFV4939W1Z3
+State Code / राज्य कोड - 33
+
+B11l  No / बिल नं. : SPW/26-27/0650
+दिनांक : 2026-11-27
+PO No.:  PO-2026-0029
+क्रेता (Bill To): Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+_ _ _ ___
+क्र.       Description                     HSN/SAC    Qty  / मात्रा  दर (Rs)    Am0unt   
+------------------------------------------------------------------------------
+1)         Silencer Clamp SC-50            8484       200 NOS    64.50      12,900.00
+2          Thermostat Valve TV-82          87083000   120 Nos    354.27     42,512.40
+3.         Engine Mount EM-3               87083000   10 Nos     776.15     7,761.50 
+4.         Tie Rod End TR-19               7318       20 pcs     502.45     10,049.00
+------------------------------------------------------------------------------
+                              Taxable Value / कर योग्य मूल्य : 73,222.90
+                              IGST @ 28%: 20,502.41
+                              Total Arn0unt / कुल राशि - 93,725.31
+
+Goods once sold will not be taken back.  Authorised Signatory

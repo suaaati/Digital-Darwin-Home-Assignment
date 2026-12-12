@@ -1,0 +1,23 @@
+          Iyer Castings Pvt Ltd
+      Plot 39, Industrial Area, Aurangabad, Maharashtra
+GST No. / जीएसटी नं.: 27FAMPM9207X1ZC     State Code / राज्य कोड : 27
+
+              TAX INVOICE
+
+Invoice No. : INV/ICP/373     Date: 27-09-2026
+PO Ref / क्रय आदेश सं. : PO/2026/0002
+क्रेता (Bill To): Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+S.No        Item / विवरण                     HSN/SAC     Qty / मात्रा   Rate        Tax %       Amount / राशि
+------------------------------------------------------------------------------
+1           Oil Filter OF-12                 8413        150 Nos     118.41      12%         17,761.50
+2.          Disc Rotor DR-260                8413        20 pcs      1433.44     12%         28,668.80
+3.          Steering Rack Boot SR-5          8409        80 pcs      245.00      12%         19,600.00
+4.          Leaf Spring LS-900               8409        120 NOS     2920.42     12%         350,450.40
+------------------------------------------------------------------------------
+                              Taxable Value:  416,480.70
+                              IGST @ 12%: 49,977.68
+                              Grand Total - 466,458.38
+
+भुगतान शर्तें: 30 दिन | Subject to Aurangabad jurisdiction

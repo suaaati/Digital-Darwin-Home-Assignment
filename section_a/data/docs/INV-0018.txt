@@ -1,0 +1,24 @@
+          NAVKAR AUTO COMPONENTS & CO.
+      Plot 82, Industrial Area, New Delhi, Delhi
+जीएसटीआईएन:  07MAAHL4975Q1Z6     राज्य कोड - 07
+
+              Tax Invoice / कर चालान
+
+चालान संख्या - NAC/26-27/0336     Inv0ice  Date / दिनांक: 24.09.2026
+PO No.: PO-2026-0017
+Consignee: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+क्र.         Description                       HSN/SAC      Qty          दर  (Rs)     GST%         Amount   
+------------------------------------------------------------------------------
+1            Oil Filter OF-12                  4009         60 pcs       121.23       28%          7,273.80 
+2.           Leaf Spring LS-900                8413         60 pcs       3156.20      28%          189,372.00
+3)           Alternator Belt AB-66             4009         200 pcs      278.13       28%          55,626.00
+4.           Ball Joint BJ-11                  8413         200 NOS      474.83       28%          94,966.00
+5            Steering Rack Boot SR-5           4009         20 Nos       254.50       28%          5,090.00 
+------------------------------------------------------------------------------
+                              कर योग्य मूल्य : 352,327.80
+                              IGST  / एकीकृत कर @ 28%: 98,651.78
+                              कुल योग - 450,979.58
+
+भुगतान शर्तें: 30 दिन | Subject to New Delhi jurisdiction

@@ -1,0 +1,23 @@
+          Iyer Polymers Industries
+      Plot 155, Industrial Area, Hosur Road, Karnataka
+GSTIN/UIN - 29CMKPT2526V1ZT     State Code / राज्य कोड: 29
+
+              Tax lnvo1ce / कर चालान
+
+चालान संख्या: IPI/26-27/0696     Inv0ice  Date / दिनांक:  26-08-2026
+Buyer's Order No. - PO/2026/0040
+Buyer / क्रेता: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+क्र.         Item / विवरण                      HSN/SAC      Qty  / मात्रा    दर (Rs)      Tax %        Am0unt / राशि
+------------------------------------------------------------------------------
+1)           Air Filter AF-30                  8421         40 NOS       227.58       18%          9,103.20 
+2            Leaf Spring LS-900                4009         150          3376.00      18%          506,400.00
+3            Clutch Plate CP-180               7318         40 NOS       1282.89      18%          51,315.60
+4)           Head Lamp Assy HL-2               4010         200 Nos      1819.01      18%          363,802.00
+------------------------------------------------------------------------------
+                              Sub Total - Rs. 930,620.80
+                              एकीकृत कर (IGST) @ 18%: Rs. 167,511.74
+                              Total  Amount / कुल राशि - Rs. 1,098,132.54
+
+भुगतान शर्तें: 30 दिन | Subject to Hosur Road jurisdiction

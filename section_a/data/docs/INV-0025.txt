@@ -1,0 +1,22 @@
+          BALAJI TOOLS & DIES PVT. LTD.
+      Plot 38, Industrial Area, Faridabad, Haryana
+जीएसटीआईएन - 06EWUCF9060B1Z4     State Code / राज्य कोड : 06
+
+              Tax Invoice / कर चालान
+
+Invoice No / चालान सं. : 0202/2026-27     Dated - 24.09.2026
+PO No.:  PO 2026 0024
+Buyer / क्रेता: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+S.No         Description                       HSN/SAC      Qty / मात्रा    Rate         Tax %        Amount   
+------------------------------------------------------------------------------
+1            Silencer Clamp SC-50              8511         80 NOS       67.03        18%          5,362.40 
+2.           Tie Rod End TR-19                 87083000     24 Nos       541.10       18%          12,986.40
+------------------------------------------------------------------------------
+                              कर योग्य मूल्य - Rs. 18,348.80
+                              CGST @ 9%: Rs. 1,651.39
+                              SGST @ 9%: Rs. 1,651.39
+                              Grand Total / कुल योग:  Rs. 21,651.58
+
+Goods once sold will not be taken back.  Authorised Signatory

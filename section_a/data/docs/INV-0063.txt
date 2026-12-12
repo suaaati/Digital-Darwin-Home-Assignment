@@ -1,0 +1,24 @@
+          Deccan Precision Works Pvt Ltd
+      Plot 221, Industrial Area, Belagavi, Karnataka
+जीएसटीआईएन: 29EZNFT4283K1ZV     State Code / राज्य कोड - 29
+
+              TAX INVOICE
+
+Inv. No: INV/DPW/320     Invoice Date / दिनांक:  12-05-2026
+PO Ref / क्रय आदेश सं. : PO-2026-0060
+Consignec: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+Sr           Description                       HSN          Qty / मात्रा    Unit Price    राशि     
+------------------------------------------------------------------------------
+1            Wiper Motor WM-14                 4009         120 Nos      1269.73      152367.60
+2            Wheel Bearing WB-6204             8421         150 NOS      365.02       54753.00 
+3.           Ball Joint BJ-11                  8421         40 Nos       433.21       17328.40 
+4            Gasket Kit GK-21                  87083000     20 pcs       438.37       8767.40  
+5            Thermostat Valve TV-82            84212300     80 Nos       327.24       26179.20 
+------------------------------------------------------------------------------
+                              Sub Total:  259395.60
+                              IGST @ 28%: 72630.77
+                              कुल योग: 332026.37
+
+Payment terms: 45 days. E. & O.E.

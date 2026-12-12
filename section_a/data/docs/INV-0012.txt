@@ -1,0 +1,23 @@
+कर चालान (TAX INVOICE)
+==============================================================
+Supplier: GANESH AUTO ELECTRICALS & CO., Kolhapur (Maharashtra)
+GSTIN - 27HMXHU5654C1ZN
+State Code / राज्य कोड : 27
+
+Invoice No / चालान सं. : INV/GAE/453
+दिनांक - 16.04.2026
+Buyer's Order No.:  PO-2026-0011
+Buyer / क्रेता: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+S.No      | Item / विवरण                   | HSN       | Qty / मात्रा | Unit Price | Tax %     | Amount / राशि
+------------------------------------------------------------------------------
+1.        | Fuel Injector FI-4             | 8484      | 250 NOS   | 2769.19   | 18%       | 692,297.50
+2         | Engine Mount EM-3              | 4010      | 60        | 816.41    | 18%       | 48,984.60
+------------------------------------------------------------------------------
+    Sub Total : 741,282.10
+    CGST / केंद्रीय कर @ 9%: 66,715.39
+    राज्य कर (SGST) @ 9%: 66,715.39
+    Grand Total / कुल योग - 874,712.88
+
+Certified that the particulars given above are true and correct.

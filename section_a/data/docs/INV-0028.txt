@@ -1,0 +1,24 @@
+कर  चालान (TAX INVOICE)
+==============================================================
+Supplier: Sharma & Sons Tools & Dies Enterprises, Vadodara (Gujarat)
+GSTIN/UIN - 24NTSPS1719C1Z9
+Stote C0de / राज्य कोड - 24
+
+Invoice No. - INV/SST/441
+दिनांक - 12-04-2026
+क्रय आदेश संख्या - PO/2026/0027
+Consignee: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+क्र.      | Particulars                    | HSN/SAC   | Qty       | Unit Price | Tax %     | Amount / राशि
+------------------------------------------------------------------------------
+1         | Horn Relay HR-12V              | 4009      | 80 Nos    | 90.27     | 28%       | 7,221.60 
+2.        | Silencer Clamp SC-50           | 8511      | 150       | 65.50     | 28%       | 9,825.00 
+3)        | Ball Joint BJ-11               | 8409      | 80 pcs    | 465.14    | 28%       | 37,211.20
+4.        | Air Filter AF-30               | 8708      | 60 Nos    | 221.04    | 28%       | 13,262.40
+------------------------------------------------------------------------------
+    Taxable Valuc: 67,520.20
+    IGST / एकीकृत कर @ 28%: 18,905.66
+    Grand Total:  86,425.86
+
+Certified that the particulars given above are true and correct.

@@ -1,0 +1,25 @@
+कर चालान (TAX INVOICE)
+==============================================================
+Supp1ier: Narmada Fasteners Enterprises, Nashik (Maharashtra)
+जीएसटीआईएन:  27TEDFD7144F1ZU
+State Code / राज्य कोड : 27
+
+Inv0ice No / चालान सं. - NFE-00479
+दिनांक : 24-08-2026
+Purchase Order : PO-2026-0008
+क्रेता (Bill To): Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+Sr         विवरण                           HSN        Qty / मात्रा  Rate / दर  कर %       Amount / राशि
+------------------------------------------------------------------------------
+1.         Ball Joint BJ-11                8421       150        501.54     12%        75,231.00
+2          Horn Relay HR-12V               84212300   40         87.74      12%        3,509.60 
+3.         Wiper Motor WM-14               8413       20 Nos     1391.25    12%        27,825.00
+4)         Silencer Clamp SC-50            8511       60 NOS     66.62      12%        3,997.20 
+------------------------------------------------------------------------------
+                              Taxable Value : Rs. 110,562.80
+                              CGST / केंद्रीय कर @ 6%: Rs. 6,633.77
+                              राज्य कर (SGST) @ 6%: Rs. 6,633.77
+                              Grond Total / कुल योग : Rs. 123,830.34
+
+Certified that the particulars given above are true and correct.

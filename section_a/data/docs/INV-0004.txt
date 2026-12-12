@@ -1,0 +1,24 @@
+          TIRUPATI POLYMERS LLP
+      Plot 4, Industrial Area, New Delhi, Delhi
+जीएसटीआईएन - 07WAVHP5827T1Z8     राज्य कोड:  07
+
+              कर चालान (TAX INVOICE)
+
+चालान संख्या : INV/TPL/546     Invoice Date / दिनांक - 03/06/2026
+क्रय आदेश संख्या:  PO/2026/0003
+Bill To: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+क्र.        Description                      HSN/SAC     Qty         दर (Rs)     राशि     
+------------------------------------------------------------------------------
+1.          Wheel Bearing WB-6204            7318        100         328.53      32,853.00
+2.          Brake Pad Set BP-220             8482        50 pcs      433.07      21,653.50
+3           Alternator Belt AB-66            4010        250         298.59      74,647.50
+4           Brake Drum BD-280                4009        40          1653.10     66,124.00
+5)          Gasket Kit GK-21                 87083000    80 NOS      415.36      33,228.80
+------------------------------------------------------------------------------
+                              कर योग्य मूल्य - 228,506.80
+                              IGST @ 18%: 41,131.22
+                              Invoice Total (INR): 269,638.02
+
+भुगतान शर्तें: 30 दिन | Subject to New Delhi jurisdiction

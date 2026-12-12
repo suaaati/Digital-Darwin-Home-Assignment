@@ -1,0 +1,22 @@
+TAX INVOICE - Original for Recipient
+==============================================================
+From: Ganesh Auto Components & Co., Chennai (Tamil Nadu)
+GSTIN:  33VHECL7939D1ZJ
+State Code / राज्य कोड : 33
+
+चालान संख्या:  0461/2026-27
+Datc - 11.08.2026
+PO No. : PO/2026/0062
+क्रेता (Bill To): Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+S.No       विवरण                           HSN        Qty / मात्रा  Ratc       Amount   
+------------------------------------------------------------------------------
+1.         Leaf Spring LS-900              4009       50 Nos     3348.70    167435.00
+2          Steering Rack Boot SR-5         7318       20 pcs     257.14     5142.80  
+------------------------------------------------------------------------------
+                              Taxable Value / कर योग्य मूल्य: 172577.80
+                              IGST @ 18%: 31064.00
+                              Total Amount / कुल राशि - 203641.80
+
+Certified that the particulars given above are true and correct.

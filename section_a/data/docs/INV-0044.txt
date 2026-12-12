@@ -1,0 +1,21 @@
+          Arihant Polymers & Co.
+      Plot 88, Industrial Area, Hyderabad, Telangana
+जीएसटीआईएन: 36AAJHP4322L1ZX     State  Code:  36
+
+              कर चालान (TAX INVOICE)
+
+Invoice  No.: 0163/2026-27     दिनांक : 14/05/2026
+क्रय आदेश संख्या : PO/2026/0042
+8uyer / क्रेता: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+S.No         Particulars                       HSN/SAC      मात्रा       Rate         राशि     
+------------------------------------------------------------------------------
+1            Spark Plug SP-9                   84212300     24 NOS       100.66       2,415.84 
+2            Fuel Inject0r FI-4                8708         40 Nos       2756.80      110,272.00
+------------------------------------------------------------------------------
+                              Taxablc Value / कर योग्य मूल्य: Rs. 112,687.84
+                              IGST @ 18%: Rs. 20,283.81
+                              कुल योग : Rs. 132,971.65
+
+Payment terms: 45 days. E. & O.E.

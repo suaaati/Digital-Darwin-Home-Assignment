@@ -1,0 +1,23 @@
+          Konkon Steel Traders Pvt Ltd
+      Plot 237, Industrial Area, Belagavi, Karnataka
+GSTIN - 29WSGPF3047N1ZT     राज्य कोड:  29
+
+              Tax Invoice / कर चालान
+
+Inv. No : 0268/2026-27     Dated : 12.07.2026
+PO No.: PO-2025-7545
+Buyer  / क्रेता: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+क्र.        Item / विवरण                     HSN/SAC     Quantity    Unit Price   राशि     
+------------------------------------------------------------------------------
+1           Bush Kit BK-16                   87083000    20 Nos      249.74      4994.80  
+2.          Piston Ring Set PR-77            4009        120 Nos     830.78      99693.60 
+3.          Brake Pad Set BP-220             8708        150 pcs     483.88      72582.00 
+4)          Gasket Kit GK-21                 87088000    20          419.95      8399.00  
+------------------------------------------------------------------------------
+                              Taxable Value / कर योग्य मूल्य - 185669.40
+                              एकीकृत कर (IGST) @ 12%: 22280.33
+                              कुल योग: 207949.73
+
+Goods once sold will not be taken back.  Authorised Signatory

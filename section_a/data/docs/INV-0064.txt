@@ -1,0 +1,23 @@
+Tax  Invoice / कर चालान
+==============================================================
+Supp1ier: NARMADA CASTINGS & CO., Hosur Road (Karnataka)
+GST No. / जीएसटी नं. : 29FZSCF5155T1ZU
+State Code / राज्य कोड - 29
+
+Bill No / बिल नं. : 0680/2026-27
+दिनांक - 10-07-2026
+क्रय आदेश संख्या:  PO-2026-0061
+Bill  To: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+S.No       Description                     HSN/SAC    मात्रा     Rate       कर %       राशि     
+------------------------------------------------------------------------------
+1.         Ball Joint BJ-11                4010       24         476.98     18%        11,447.52
+2)         Horn Relay HR-12V               4009       10 NOS     89.63      18%        896.30   
+3.         Fuel Injector FI-4              87088000   24 pcs     2755.99    18%        66,143.76
+------------------------------------------------------------------------------
+                              Taxable Value / कर योग्य मूल्य: 78,487.58
+                              एकीकृत कर (IGST) @ 18%: 14,127.76
+                              Grand Total:  92,615.34
+
+Certified that the particulars given above are true and correct.

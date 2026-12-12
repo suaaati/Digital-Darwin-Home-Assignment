@@ -1,0 +1,21 @@
+          Reddy Steel Traders & Co.
+      Plot 76, Industrial Area, Faridabad, Haryana
+GST No. / जीएसटी नं.: 06TKMPN3091Z1ZE     State Code : 06
+
+              Tax Invoice / कर चालान
+
+Bill No / बिल नं. : INV/RST/121     Invoice Date / दिनांक : 05-08-2026
+PO Ref / क्रय आदेश सं.: PO 2026 0033
+Consignec: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+S.No         Description                       HSN/SAC      Qty / मात्रा    Unit Price    Amount / राशि
+------------------------------------------------------------------------------
+1            Silencer Clamp SC-50              87083000     100          60.43        6043.00  
+2            Radiator Hose RH-8                8482         250          181.82       45455.00 
+------------------------------------------------------------------------------
+                              Taxable Value : 51498.00
+                              एकीकृत कर (IGST) @ 18%: 9269.64
+                              Total Amount / कुल राशि - 60767.64
+
+Payment terms: 45 days. E. & O.E.

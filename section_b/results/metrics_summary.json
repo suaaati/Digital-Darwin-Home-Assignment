@@ -1,0 +1,174 @@
+{
+ "test (300 rows)": {
+  "base": {
+   "field_f1_micro": 0.6419,
+   "field_f1_macro": 0.6212,
+   "exact_match": 0.0267,
+   "valid_json_strict": 0.0067,
+   "valid_json_lenient": 0.9567,
+   "per_field": {
+    "doc_type": {
+     "precision": 0.8531,
+     "recall": 0.8746,
+     "f1": 0.8637,
+     "accuracy": 0.8167
+    },
+    "payment_mode": {
+     "precision": 0.5442,
+     "recall": 0.7064,
+     "f1": 0.6148,
+     "accuracy": 0.53
+    },
+    "vendor_name": {
+     "precision": 0.7666,
+     "recall": 0.7639,
+     "f1": 0.7652,
+     "accuracy": 0.7333
+    },
+    "gstin": {
+     "precision": 0.9488,
+     "recall": 0.9026,
+     "f1": 0.9251,
+     "accuracy": 0.8767
+    },
+    "invoice_date": {
+     "precision": 0.6582,
+     "recall": 0.1919,
+     "f1": 0.2971,
+     "accuracy": 0.2133
+    },
+    "total_inr": {
+     "precision": 0.2509,
+     "recall": 0.2727,
+     "f1": 0.2613,
+     "accuracy": 0.2433
+    }
+   }
+  },
+  "fine_tuned": {
+   "field_f1_micro": 0.9991,
+   "field_f1_macro": 0.9991,
+   "exact_match": 0.9933,
+   "valid_json_strict": 1.0,
+   "valid_json_lenient": 1.0,
+   "per_field": {
+    "doc_type": {
+     "f1": 1.0,
+     "accuracy": 1.0
+    },
+    "payment_mode": {
+     "f1": 1.0,
+     "accuracy": 1.0
+    },
+    "vendor_name": {
+     "f1": 1.0,
+     "accuracy": 1.0
+    },
+    "gstin": {
+     "f1": 1.0,
+     "accuracy": 1.0
+    },
+    "invoice_date": {
+     "f1": 0.9945,
+     "accuracy": 0.9933
+    },
+    "total_inr": {
+     "f1": 1.0,
+     "accuracy": 1.0
+    }
+   },
+   "wrong_rows": [
+    {
+     "id": "test-00065",
+     "field": "invoice_date",
+     "gold": "2026-03-20",
+     "pred": "2026-03-03"
+    },
+    {
+     "id": "test-00104",
+     "field": "invoice_date",
+     "gold": null,
+     "pred": "2026-07-20"
+    }
+   ]
+  }
+ },
+ "stress (200 rows, unseen wordings, not used in training)": {
+  "base": {
+   "field_f1_micro": 0.5859,
+   "field_f1_macro": 0.5633,
+   "exact_match": 0.0,
+   "valid_json_strict": 0.0,
+   "valid_json_lenient": 0.91,
+   "per_field": {
+    "doc_type": {
+     "f1": 0.7033,
+     "accuracy": 0.655
+    },
+    "payment_mode": {
+     "f1": 0.5644,
+     "accuracy": 0.48
+    },
+    "vendor_name": {
+     "f1": 0.7547,
+     "accuracy": 0.705
+    },
+    "gstin": {
+     "f1": 0.8855,
+     "accuracy": 0.825
+    },
+    "invoice_date": {
+     "f1": 0.1991,
+     "accuracy": 0.145
+    },
+    "total_inr": {
+     "f1": 0.273,
+     "accuracy": 0.245
+    }
+   }
+  },
+  "fine_tuned": {
+   "field_f1_micro": 0.9819,
+   "field_f1_macro": 0.9822,
+   "exact_match": 0.88,
+   "valid_json_strict": 1.0,
+   "valid_json_lenient": 1.0,
+   "rows_with_an_error": 24,
+   "per_field": {
+    "doc_type": {
+     "f1": 0.9399,
+     "accuracy": 0.945
+    },
+    "payment_mode": {
+     "f1": 0.986,
+     "accuracy": 0.98
+    },
+    "vendor_name": {
+     "f1": 0.9841,
+     "accuracy": 0.985
+    },
+    "gstin": {
+     "f1": 0.9972,
+     "accuracy": 0.995
+    },
+    "invoice_date": {
+     "f1": 0.9946,
+     "accuracy": 0.99
+    },
+    "total_inr": {
+     "f1": 0.9915,
+     "accuracy": 0.985
+    }
+   }
+  }
+ },
+ "run": {
+  "base_model": "Qwen/Qwen3-0.6B",
+  "gpu": "Tesla T4 (free Colab)",
+  "train_seconds": 1821,
+  "train_rows": 2600,
+  "epochs": 2,
+  "optimizer_steps": 650,
+  "date": "2026-12-12"
+ }
+}

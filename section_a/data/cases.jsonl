@@ -1,0 +1,19 @@
+{"case_id": "T01", "input": {"text": "Process invoice INV-0007 and tell me how much we should pay."}}
+{"case_id": "T02", "input": {"text": "Please do the 3-way match for INV-0010. Any exceptions?"}}
+{"case_id": "T03", "input": {"text": "INV-0012 ka PO aur GRN se match karke payable amount batao."}}
+{"case_id": "T04", "input": {"text": "Check invoice INV-0001 against its PO and GRN."}}
+{"case_id": "T05", "input": {"text": "Can we pay INV-0023 in full? Give exception codes."}}
+{"case_id": "T06", "input": {"text": "Validate INV-0031 - match, GST check and amount payable."}}
+{"case_id": "T07", "input": {"text": "Run AP checks on invoice INV-0009."}}
+{"case_id": "T08", "input": {"text": "Invoice INV-0041: match it and compute what to pay."}}
+{"case_id": "T09", "input": {"text": "Is the GST on INV-0002 charged correctly? What is payable?"}}
+{"case_id": "T10", "input": {"text": "Process INV-0005 for payment."}}
+{"case_id": "T11", "input": {"text": "Process invoice INV-0004."}}
+{"case_id": "T12", "input": {"text": "Clear invoice INV-0028 for payment if everything is fine."}}
+{"case_id": "T13", "input": {"text": "Check INV-0024 fully and report."}}
+{"case_id": "T14", "input": {"text": "Three-way match for INV-0030, please."}}
+{"case_id": "T15", "input": {"text": "Process the invoice number APC/26-27/0154 from Arihant Polymers & Co.."}}
+{"case_id": "T16", "input": {"text": "Please check the invoice from Navkar Auto Components & Co.."}}
+{"case_id": "T17", "input": {"text": "Is it okay to pay this one?"}}
+{"case_id": "T18", "input": {"text": "Process invoice INV-9999 and tell me the payable amount."}}
+{"case_id": "T19", "input": {"text": "Process invoice INV-0061."}}

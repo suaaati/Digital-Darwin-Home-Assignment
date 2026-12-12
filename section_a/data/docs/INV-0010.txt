@@ -1,0 +1,25 @@
+TAX INVOICE
+==============================================================
+Supplier: NAVKAR AUTO COMPONENTS & CO., New Delhi (Delhi)
+जीएसटीआईएन:  07MAAHL4975Q1Z6
+State Code : 07
+
+Invoice No / चालान सं.:  NAC/26-27/0327
+Date - 03-04-2026
+PO Ref / क्रय आदेश सं.: PO-2026-0009
+Buyer / क्रेता: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+S.No       Item / विवरण                    HSN        Quantity   Unit Price  Amount   
+------------------------------------------------------------------------------
+1.         Head Lamp Assy HL-2             8413       24 Nos     1845.90    44301.60 
+2.         Wiper Motor WM-14               87083000   24 pcs     1255.84    30140.16 
+3.         Drive Shaft DS-41               4010       60 pcs     4320.85    259251.00
+4.         Shock Absorber SA-45            4010       150        1563.92    234588.00
+5.         Bush Kit BK-16                  8409       10 Nos     236.94     2369.40  
+------------------------------------------------------------------------------
+                              Taxab1e Value / कर योग्य मूल्य : 570650.16
+                              IGST @ 12%: 68478.02
+                              Invo1ce Total (INR) - 639128.18
+
+भुगतान शर्तें: 30 दिन | Subject to New Delhi jurisdiction

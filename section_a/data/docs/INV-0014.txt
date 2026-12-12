@@ -1,0 +1,23 @@
+Tax Invoice / कर चालान
+==============================================================
+Supplier: Navkar Fasteners Industries, Kanpur (Uttar Pradesh)
+जीएसटीआईएन:  09GWFCW8925B1ZQ
+State Code / राज्य कोड: 09
+
+Invoice No. - INV/NFI/582
+Dated: 06-08-2026
+Purchose Order: PO-2026-0013
+Bill To: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+Sr         Particulars                     HSN        मात्रा     Rate / दर  राशि     
+------------------------------------------------------------------------------
+1.         Wiper Motor WM-14               8482       20 pcs     1256.61    25,132.20
+2)         Hex Bolt M10x40 (box 100)       7318       80 pcs     398.56     31,884.80
+3.         Brake Drum BD-280               7318       10         1653.37    16,533.70
+------------------------------------------------------------------------------
+                              Sub Total:  73,550.70
+                              IGST / एकीकृत कर @ 18%: 13,239.13
+                              Grand Total:  86,789.83
+
+भुगतान शर्तें: 30 दिन | Subject to Kanpur jurisdiction

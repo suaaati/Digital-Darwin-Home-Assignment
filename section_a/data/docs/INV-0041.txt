@@ -1,0 +1,22 @@
+          KONKAN STEEL TRADERS LLP
+      Plot 122, Industrial Area, Hyderabad, Telangana
+GST No. / जीएसटी नं. : 36LPSFL8080N1Z7     State Code / राज्य कोड:  36
+
+              TAX  INVOICE - Original for Recipient
+
+चालान संख्या : 0386/2026-27     Dated:  14.09.2026
+Purchase Order:  PO-2025-8902
+Consignee: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+S.No        Porticulars                      HSN         Qty         Rate        Tax  %      Amount / राशि
+------------------------------------------------------------------------------
+1.          Silencer Clamp SC-50             8413        100 pcs     63.04       18%         6,304.00 
+2)          Radiator Hose RH-8               8708        50 Nos      171.47      18%         8,573.50 
+3.          Engine Mount EM-3                8482        250 NOS     803.10      18%         200,775.00
+------------------------------------------------------------------------------
+                              Sub Total:  Rs. 215,652.50
+                              IGST / एकीकृत कर @ 18%: Rs. 38,817.45
+                              कुल योग:  Rs. 254,469.95
+
+Certified that the particulars given above are true and correct.

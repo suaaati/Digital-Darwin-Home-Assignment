@@ -1,0 +1,25 @@
+Tax Invoice / कर चालान
+==============================================================
+5upp1ier: KONKAN STEEL TRADERS INDUSTRlES, Gurugram (Haryana)
+GST No. / जीएसटी नं.: 06LDRHU2797E1Z2
+State Code: 06
+
+_ _ _ ___
+चालान संख्या:  KST/26-27/0045
+दिनांक:  2026-10-07
+Buyer's Order No.:  PO-2026-0030
+Bill To: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+क्र.      | Particulars                    | HSN/SAC   | Qty / मात्रा | Rate      | कर %      | Arnount  / राशि
+------------------------------------------------------------------------------
+1.        | Steering Rack Boot SR-5        | 4009      | 100 NOS   | 305.18    | 18%       | 30,518.00
+2         | Silencer Clamp SC-50           | 8511      | 10 pcs    | 60.83     | 18%       | 608.30   
+3)        | Gasket Kit GK-21               | 4010      | 24 Nos    | 404.40    | 18%       | 9,705.60 
+4)        | Tie Rod End TR-19              | 4010      | 120 NOS   | 500.65    | 18%       | 60,078.00
+------------------------------------------------------------------------------
+    कर योग्य मूल्य : 100,909.90
+    IGST / एकीकृत कर @ 18%: 18,163.78
+    Invoice Tota1 (INR): 119,073.68
+
+भुगतान शर्तें: 30 दिन | Subject to Gurugram jurisdiction

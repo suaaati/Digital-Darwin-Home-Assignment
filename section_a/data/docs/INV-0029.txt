@@ -1,0 +1,23 @@
+TAX INVOICE - Original for Recipient
+==============================================================
+Supplier / आपूर्तिकर्ता: IYER BEARINGS & CO., Pune (Maharashtra)
+GSTIN/UIN: 27USGHV5511Q1ZX
+State Code / राज्य कोड : 27
+
+Invoice No. - IBC-00538
+Invoice Date / दिनांक : 08-05-2026
+Buyer's Order No.:  PO/2026/0028
+Bill To: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+क्र.      | Description                    | HSN       | Qty / मात्रा | Rate / दर | Tax %     | Amount / राशि
+------------------------------------------------------------------------------
+1         | Thermostat Valve TV-82         | 8511      | 120       | 336.53    | 18%       | 40,383.60
+2         | Leaf Spring LS-900             | 8482      | 16 NOS    | 3297.79   | 18%       | 52,764.64
+------------------------------------------------------------------------------
+    Taxable Value / कर योग्य मूल्य - Rs. 93,148.24
+    केंद्रीय कर (CGST) @ 9%: Rs. 8,383.34
+    SGST / राज्य कर @ 9%: Rs. 8,383.34
+    कुल योग: Rs. 109,914.92
+
+भुगतान शर्तें: 30 दिन | Subject to Pune jurisdiction

@@ -1,0 +1,23 @@
+TAX INVOICE - Original for Recipient
+==============================================================
+Supplier / आपूर्तिकर्ता: REDDY CASTINGS LLP, Chennai (Tamil Nadu)
+GSTIN/UIN:  33JPTHC6278K1ZL
+State Code / राज्य कोड - 33
+
+Inv. No:  0060/2026-27
+Date : 19-04-2026
+क्रय आदेश संख्या: PO-2026-0041
+Bill To: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+S.No       Item / विवरण                    HSN/SAC    Quantity   दर (Rs)    राशि     
+------------------------------------------------------------------------------
+1          Hex Bolt M10x40 (box 100)       8708       120 NOS    372.11     44,653.20
+2          Oil Filter OF-12                8413       250 pcs    121.59     30,397.50
+3)         Engine Mount EM-3               8409       20 pcs     767.19     15,343.80
+------------------------------------------------------------------------------
+                              Sub Total : Rs. 90,394.50
+                              IGST / एकीकृत कर @ 18%: Rs. 16,271.01
+                              Invoice Total (INR):  Rs. 106,665.51
+
+भुगतान शर्तें: 30 दिन | Subject to Chennai jurisdiction

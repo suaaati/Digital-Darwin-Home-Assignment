@@ -1,0 +1,22 @@
+          Dcccan Precision Works Pvt Ltd
+      Plot 179, Industrial Area, Belagavi, Karnataka
+जीएसटीआईएन:  29EZNFT4283K1ZV     राज्य कोड: 29
+
+              कर चालान (TAX INVOICE)
+
+Invoice No. - INV/DPW/317     lnvoice Date / दिनांक - 27/07/2026
+Purchase Ordcr : PO 2026 0056
+Consignee: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+Sr          Description                      HSN/SAC     Quantity    Rate / दर   Amount  / राशि
+------------------------------------------------------------------------------
+1           Hex Bolt M10x40 (box 100)        7318        20 NOS      379.04      7,580.80 
+2)          Tie Rod End TR-19                8708        150 NOS     479.24      71,886.00
+3           Thermostat Valve TV-82           84212300    50 Nos      342.50      17,125.00
+------------------------------------------------------------------------------
+                              Sub Tota1: 96,591.80
+                              एकीकृत  कर (IGST) @ 18%: 17,386.52
+                              lnvoice Total (INR) - 113,978.32
+
+Payment terms: 45 days. E. & O.E.

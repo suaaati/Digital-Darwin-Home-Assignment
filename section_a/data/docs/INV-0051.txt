@@ -1,0 +1,22 @@
+TAX INVOICE - Original for Recipient
+==============================================================
+Supplier: Tirupati Polymers LLP, New Delhi (Delhi)
+GST No. / जीएसटी नं.:  07WAVHP5827T1Z8
+State  Code / राज्य कोड - 07
+
+Bill No / बिल नं. - INV/TPL/549
+दिनांक:  19/10/2026
+Purchase Order:  PO-2026-0048
+Consignee: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+S.No       Description                     HSN        Qty        Rate       कर %       राशि     
+------------------------------------------------------------------------------
+1)         Tie Rod End TR-19               8708       120 Nos    527.32     18%        63,278.40
+2          Head Lamp Assy HL-2             87083000   50 Nos     1874.80    18%        93,740.00
+------------------------------------------------------------------------------
+                              Sub Total : Rs. 157,018.40
+                              IGST @ 18%: Rs. 28,263.31
+                              कुल योग:  Rs. 185,281.71
+
+भुगतान शर्तें: 30 दिन | Subject to New Delhi jurisdiction

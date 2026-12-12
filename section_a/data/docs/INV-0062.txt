@@ -1,0 +1,24 @@
+कर चालान (TAX INVOICE)
+==============================================================
+Supplier / आपूर्तिकर्ता: ANNAPURNA PRECISION WORKS & CO., Ahmedabad (Gujarat)
+GST No. / जीएसटी नं. - 24ACQFP8930X1ZT
+State Code / राज्य कोड - 24
+
+Inv. No : APW-00682
+Invoice Date / दिनांक:  15.08.2026
+PO No.:  PO/2026/0059
+Bi1l To: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+क्र.       विवरण                           HSN        मात्रा     Rotc       Amount   
+------------------------------------------------------------------------------
+1.         Thermostat Valve TV-82          4010       100 pcs    367.35     36,735.00
+2)         Shock Absorber SA-45            4009       80 NOS     1517.84    121,427.20
+3.         Spark Plug SP-9                 8421       24 Nos     92.49      2,219.76 
+4.         Oil Filter OF-12                87083000   20 Nos     120.42     2,408.40 
+------------------------------------------------------------------------------
+                              Taxable Value / कर योग्य मूल्य - 162,790.36
+                              IGST @ 28%: 45,581.30
+                              Total Amount / कुल राशि - 208,371.66
+
+भुगतान शर्तें: 30 दिन | Subject to Ahmedabad jurisdiction

@@ -1,0 +1,24 @@
+          DECCAN CASTINGS PVT. LTD.
+      Plot 125, Industrial Area, Aurangabad, Maharashtra
+जीएसटीआईएन:  27MSXFN4782M1ZT     State Code - 27
+
+              TAX INVOICE
+
+lnv0ice No / चालान सं. : DCP-00599     दिनांक - 06-06-2026
+Buyer's Order No.:  PO/2026/0005
+Consignee: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+क्र.        विवरण                            HSN/SAC     Qty / मात्रा   दर (Rs)     राशि     
+------------------------------------------------------------------------------
+1.          Ball Joint BJ-11                 7318        40 Nos      523.72      20,948.80
+2.          Hex Bolt M10x40 (box 100)        8482        120 pcs     358.84      43,060.80
+3)          Tie Rod End TR-19                8421        24 NOS      537.04      12,888.96
+4)          Engine Mount EM-3                8421        24 Nos      787.82      18,907.68
+------------------------------------------------------------------------------
+                              Taxable Value / कर योग्य मूल्य: 95,806.24
+                              CGST / केंद्रीय कर @ 6%: 5,748.38
+                              SGST / राज्य कर @ 6%: 5,748.38
+                              Grond Total / कुल योग - 107,302.99
+
+भुगतान शर्तें: 30 दिन | Subject to Aurangabad jurisdiction

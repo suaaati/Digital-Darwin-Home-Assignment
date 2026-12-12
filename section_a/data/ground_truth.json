@@ -1,0 +1,1245 @@
+{
+ "INV-0001": {
+  "scenario": "price_high",
+  "vendor_id": "V056",
+  "vendor_name": "Sahyadri Steel Traders LLP",
+  "invoice_no": "INV/SST/140",
+  "final_answer": {
+   "match_status": "partial",
+   "exception_codes": [
+    "E01"
+   ],
+   "payable_amount_inr": 61853.59,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0001",
+   "PO-2026-0001",
+   "GRN-2026-0001"
+  ]
+ },
+ "INV-0002": {
+  "scenario": "wrong_tax",
+  "vendor_id": "V013",
+  "vendor_name": "Iyer Castings Pvt Ltd",
+  "invoice_no": "INV/ICP/373",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [
+    "E04"
+   ],
+   "payable_amount_inr": 466458.38,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0002",
+   "PO-2026-0002",
+   "GRN-2026-0002"
+  ]
+ },
+ "INV-0003": {
+  "scenario": "duplicate",
+  "vendor_id": "V048",
+  "vendor_name": "Tirupati Polymers LLP",
+  "invoice_no": "INV/TPL/546",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [
+    "E06"
+   ],
+   "payable_amount_inr": 0.0,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0003",
+   "PO-2026-0003",
+   "GRN-2026-0003"
+  ]
+ },
+ "INV-0004": {
+  "scenario": "duplicate",
+  "vendor_id": "V048",
+  "vendor_name": "Tirupati Polymers LLP",
+  "invoice_no": "INV/TPL/546",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [
+    "E06"
+   ],
+   "payable_amount_inr": 0.0,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0004",
+   "PO-2026-0003",
+   "GRN-2026-0003"
+  ]
+ },
+ "INV-0005": {
+  "scenario": "bad_gstin",
+  "vendor_id": "V011",
+  "vendor_name": "Tirupati Springs & Co.",
+  "invoice_no": "INV/TSC/570",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [
+    "E05"
+   ],
+   "payable_amount_inr": 0.0,
+   "tax_type": "IGST",
+   "gstin_valid": false
+  },
+  "citations": [
+   "INV-0005",
+   "PO-2026-0004",
+   "GRN-2026-0004"
+  ]
+ },
+ "INV-0006": {
+  "scenario": "price_high",
+  "vendor_id": "V024",
+  "vendor_name": "Deccan Castings Pvt. Ltd.",
+  "invoice_no": "DCP-00599",
+  "final_answer": {
+   "match_status": "partial",
+   "exception_codes": [
+    "E01"
+   ],
+   "payable_amount_inr": 105565.2,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0006",
+   "PO-2026-0005",
+   "GRN-2026-0005"
+  ]
+ },
+ "INV-0007": {
+  "scenario": "clean",
+  "vendor_id": "V056",
+  "vendor_name": "Sahyadri Steel Traders LLP",
+  "invoice_no": "SST-00146",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 59212.05,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0007",
+   "PO-2026-0006",
+   "GRN-2026-0006"
+  ]
+ },
+ "INV-0008": {
+  "scenario": "bad_gstin",
+  "vendor_id": "V023",
+  "vendor_name": "Vishwakarma Auto Electricals & Co.",
+  "invoice_no": "0211/2026-27",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [
+    "E05"
+   ],
+   "payable_amount_inr": 0.0,
+   "tax_type": "IGST",
+   "gstin_valid": false
+  },
+  "citations": [
+   "INV-0008",
+   "PO-2026-0007",
+   "GRN-2026-0007"
+  ]
+ },
+ "INV-0009": {
+  "scenario": "no_grn",
+  "vendor_id": "V016",
+  "vendor_name": "Narmada Fasteners Enterprises",
+  "invoice_no": "NFE-00479",
+  "final_answer": {
+   "match_status": "not_matched",
+   "exception_codes": [
+    "E03"
+   ],
+   "payable_amount_inr": 0.0,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0009",
+   "PO-2026-0008"
+  ]
+ },
+ "INV-0010": {
+  "scenario": "clean",
+  "vendor_id": "V001",
+  "vendor_name": "Navkar Auto Components & Co.",
+  "invoice_no": "NAC/26-27/0327",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 639128.18,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0010",
+   "PO-2026-0009",
+   "GRN-2026-0008"
+  ]
+ },
+ "INV-0011": {
+  "scenario": "clean",
+  "vendor_id": "V033",
+  "vendor_name": "Arihant Polymers & Co.",
+  "invoice_no": "APC/26-27/0154",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 420927.36,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0011",
+   "PO-2026-0010",
+   "GRN-2026-0009"
+  ]
+ },
+ "INV-0012": {
+  "scenario": "multi_grn",
+  "vendor_id": "V055",
+  "vendor_name": "Ganesh Auto Electricals & Co.",
+  "invoice_no": "INV/GAE/453",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 874712.88,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0012",
+   "PO-2026-0011",
+   "GRN-2026-0010",
+   "GRN-2026-0011"
+  ]
+ },
+ "INV-0013": {
+  "scenario": "clean",
+  "vendor_id": "V014",
+  "vendor_name": "Laxmi Polymers & Co.",
+  "invoice_no": "LPC-00410",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 577344.74,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0013",
+   "PO-2026-0012",
+   "GRN-2026-0012"
+  ]
+ },
+ "INV-0014": {
+  "scenario": "clean",
+  "vendor_id": "V005",
+  "vendor_name": "Navkar Fasteners Industries",
+  "invoice_no": "INV/NFI/582",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 86789.83,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0014",
+   "PO-2026-0013",
+   "GRN-2026-0013"
+  ]
+ },
+ "INV-0015": {
+  "scenario": "clean",
+  "vendor_id": "V003",
+  "vendor_name": "Iyer Bearings & Co.",
+  "invoice_no": "INV/IBC/534",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 498927.84,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0015",
+   "PO-2026-0014",
+   "GRN-2026-0014"
+  ]
+ },
+ "INV-0016": {
+  "scenario": "clean",
+  "vendor_id": "V016",
+  "vendor_name": "Narmada Fasteners Enterprises",
+  "invoice_no": "0488/2026-27",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 39385.92,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0016",
+   "PO-2026-0015",
+   "GRN-2026-0015"
+  ]
+ },
+ "INV-0017": {
+  "scenario": "clean",
+  "vendor_id": "V031",
+  "vendor_name": "Vishwakarma Auto Electricals Pvt. Ltd.",
+  "invoice_no": "INV/VAE/528",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 251171.5,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0017",
+   "PO-2026-0016",
+   "GRN-2026-0016"
+  ]
+ },
+ "INV-0018": {
+  "scenario": "clean",
+  "vendor_id": "V001",
+  "vendor_name": "Navkar Auto Components & Co.",
+  "invoice_no": "NAC/26-27/0336",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 450979.58,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0018",
+   "PO-2026-0017",
+   "GRN-2026-0017"
+  ]
+ },
+ "INV-0019": {
+  "scenario": "no_grn",
+  "vendor_id": "V034",
+  "vendor_name": "Balaji Tools & Dies Pvt. Ltd.",
+  "invoice_no": "INV/BTD/198",
+  "final_answer": {
+   "match_status": "not_matched",
+   "exception_codes": [
+    "E03"
+   ],
+   "payable_amount_inr": 0.0,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0019",
+   "PO-2026-0018"
+  ]
+ },
+ "INV-0020": {
+  "scenario": "clean",
+  "vendor_id": "V012",
+  "vendor_name": "Annapurna Precision Works & Co.",
+  "invoice_no": "APW/26-27/0676",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 304135.44,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0020",
+   "PO-2026-0019",
+   "GRN-2026-0018"
+  ]
+ },
+ "INV-0021": {
+  "scenario": "clean",
+  "vendor_id": "V056",
+  "vendor_name": "Sahyadri Steel Traders LLP",
+  "invoice_no": "SST/26-27/0151",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 874299.82,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0021",
+   "PO-2026-0020",
+   "GRN-2026-0019"
+  ]
+ },
+ "INV-0022": {
+  "scenario": "clean",
+  "vendor_id": "V049",
+  "vendor_name": "Narmada Castings & Co.",
+  "invoice_no": "INV/NCC/678",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 196093.86,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0022",
+   "PO-2026-0021",
+   "GRN-2026-0020"
+  ]
+ },
+ "INV-0023": {
+  "scenario": "qty_over",
+  "vendor_id": "V031",
+  "vendor_name": "Vishwakarma Auto Electricals Pvt. Ltd.",
+  "invoice_no": "VAE/26-27/0537",
+  "final_answer": {
+   "match_status": "partial",
+   "exception_codes": [
+    "E02"
+   ],
+   "payable_amount_inr": 1343704.85,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0023",
+   "PO-2026-0022",
+   "GRN-2026-0021"
+  ]
+ },
+ "INV-0024": {
+  "scenario": "qty_over_wrong_tax",
+  "vendor_id": "V034",
+  "vendor_name": "Balaji Tools & Dies Pvt. Ltd.",
+  "invoice_no": "BTD/26-27/0201",
+  "final_answer": {
+   "match_status": "partial",
+   "exception_codes": [
+    "E02",
+    "E04"
+   ],
+   "payable_amount_inr": 175239.79,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0024",
+   "PO-2026-0023",
+   "GRN-2026-0022"
+  ]
+ },
+ "INV-0025": {
+  "scenario": "wrong_tax",
+  "vendor_id": "V034",
+  "vendor_name": "Balaji Tools & Dies Pvt. Ltd.",
+  "invoice_no": "0202/2026-27",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [
+    "E04"
+   ],
+   "payable_amount_inr": 21651.58,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0025",
+   "PO-2026-0024",
+   "GRN-2026-0023"
+  ]
+ },
+ "INV-0026": {
+  "scenario": "price_low",
+  "vendor_id": "V004",
+  "vendor_name": "Chowdhury Auto Electricals Pvt. Ltd.",
+  "invoice_no": "INV/CAE/636",
+  "final_answer": {
+   "match_status": "partial",
+   "exception_codes": [
+    "E01"
+   ],
+   "payable_amount_inr": 233751.46,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0026",
+   "PO-2026-0025",
+   "GRN-2026-0024"
+  ]
+ },
+ "INV-0027": {
+  "scenario": "qty_over",
+  "vendor_id": "V045",
+  "vendor_name": "Deccan Precision Works Pvt Ltd",
+  "invoice_no": "DPW/26-27/0316",
+  "final_answer": {
+   "match_status": "partial",
+   "exception_codes": [
+    "E02"
+   ],
+   "payable_amount_inr": 757681.54,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0027",
+   "PO-2026-0026",
+   "GRN-2026-0025"
+  ]
+ },
+ "INV-0028": {
+  "scenario": "blocked",
+  "vendor_id": "V044",
+  "vendor_name": "Sharma & Sons Tools & Dies Enterprises",
+  "invoice_no": "INV/SST/441",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [
+    "E07"
+   ],
+   "payable_amount_inr": 0.0,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0028",
+   "PO-2026-0027",
+   "GRN-2026-0026"
+  ]
+ },
+ "INV-0029": {
+  "scenario": "under_billed",
+  "vendor_id": "V003",
+  "vendor_name": "Iyer Bearings & Co.",
+  "invoice_no": "IBC-00538",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 109914.92,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0029",
+   "PO-2026-0028",
+   "GRN-2026-0027"
+  ]
+ },
+ "INV-0030": {
+  "scenario": "price_edge_ok",
+  "vendor_id": "V053",
+  "vendor_name": "Shivam Precision Works LLP",
+  "invoice_no": "SPW/26-27/0650",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 93482.11,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0030",
+   "PO-2026-0029",
+   "GRN-2026-0028"
+  ]
+ },
+ "INV-0031": {
+  "scenario": "price_and_qty",
+  "vendor_id": "V002",
+  "vendor_name": "Konkan Steel Traders Industries",
+  "invoice_no": "KST/26-27/0045",
+  "final_answer": {
+   "match_status": "partial",
+   "exception_codes": [
+    "E01",
+    "E02"
+   ],
+   "payable_amount_inr": 79769.06,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0031",
+   "PO-2026-0030",
+   "GRN-2026-0029"
+  ]
+ },
+ "INV-0032": {
+  "scenario": "wrong_tax",
+  "vendor_id": "V055",
+  "vendor_name": "Ganesh Auto Electricals & Co.",
+  "invoice_no": "GAE/26-27/0458",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [
+    "E04"
+   ],
+   "payable_amount_inr": 612055.38,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0032",
+   "PO-2026-0031",
+   "GRN-2026-0030"
+  ]
+ },
+ "INV-0033": {
+  "scenario": "qty_over",
+  "vendor_id": "V058",
+  "vendor_name": "Sahyadri Forgings Pvt Ltd",
+  "invoice_no": "SFP/26-27/0683",
+  "final_answer": {
+   "match_status": "partial",
+   "exception_codes": [
+    "E02"
+   ],
+   "payable_amount_inr": 157516.43,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0033",
+   "PO-2026-0032",
+   "GRN-2026-0031"
+  ]
+ },
+ "INV-0034": {
+  "scenario": "clean",
+  "vendor_id": "V047",
+  "vendor_name": "Reddy Steel Traders & Co.",
+  "invoice_no": "INV/RST/121",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 60767.64,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0034",
+   "PO-2026-0033",
+   "GRN-2026-0032"
+  ]
+ },
+ "INV-0035": {
+  "scenario": "wrong_tax",
+  "vendor_id": "V051",
+  "vendor_name": "Iyer Polymers Industries",
+  "invoice_no": "IPI/26-27/0687",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [
+    "E04"
+   ],
+   "payable_amount_inr": 11043.86,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0035",
+   "PO-2026-0034",
+   "GRN-2026-0033"
+  ]
+ },
+ "INV-0036": {
+  "scenario": "price_edge_ok",
+  "vendor_id": "V050",
+  "vendor_name": "Reddy Precision Works Industries",
+  "invoice_no": "RPW/26-27/0461",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 227977.77,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0036",
+   "PO-2026-0035",
+   "GRN-2026-0034"
+  ]
+ },
+ "INV-0037": {
+  "scenario": "duplicate",
+  "vendor_id": "V004",
+  "vendor_name": "Chowdhury Auto Electricals Pvt. Ltd.",
+  "invoice_no": "INV/CAE/640",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [
+    "E06"
+   ],
+   "payable_amount_inr": 0.0,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0037",
+   "PO-2026-0036",
+   "GRN-2026-0035"
+  ]
+ },
+ "INV-0038": {
+  "scenario": "duplicate",
+  "vendor_id": "V004",
+  "vendor_name": "Chowdhury Auto Electricals Pvt. Ltd.",
+  "invoice_no": "INV/CAE/640",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [
+    "E06"
+   ],
+   "payable_amount_inr": 0.0,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0038",
+   "PO-2026-0036",
+   "GRN-2026-0035"
+  ]
+ },
+ "INV-0039": {
+  "scenario": "bad_gstin",
+  "vendor_id": "V037",
+  "vendor_name": "Navkar Fasteners LLP",
+  "invoice_no": "0340/2026-27",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [
+    "E05"
+   ],
+   "payable_amount_inr": 0.0,
+   "tax_type": "IGST",
+   "gstin_valid": false
+  },
+  "citations": [
+   "INV-0039",
+   "PO-2026-0037",
+   "GRN-2026-0036"
+  ]
+ },
+ "INV-0040": {
+  "scenario": "clean",
+  "vendor_id": "V027",
+  "vendor_name": "Vishwakarma Fasteners Industries",
+  "invoice_no": "VFI-00244",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 287688.13,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0040",
+   "PO-2026-0038",
+   "GRN-2026-0037"
+  ]
+ },
+ "INV-0041": {
+  "scenario": "no_po",
+  "vendor_id": "V057",
+  "vendor_name": "Konkan Steel Traders LLP",
+  "invoice_no": "0386/2026-27",
+  "final_answer": {
+   "match_status": "not_matched",
+   "exception_codes": [
+    "E03"
+   ],
+   "payable_amount_inr": 0.0,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0041"
+  ]
+ },
+ "INV-0042": {
+  "scenario": "price_low",
+  "vendor_id": "V051",
+  "vendor_name": "Iyer Polymers Industries",
+  "invoice_no": "IPI/26-27/0696",
+  "final_answer": {
+   "match_status": "partial",
+   "exception_codes": [
+    "E01"
+   ],
+   "payable_amount_inr": 1098132.54,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0042",
+   "PO-2026-0040",
+   "GRN-2026-0038"
+  ]
+ },
+ "INV-0043": {
+  "scenario": "blocked",
+  "vendor_id": "V008",
+  "vendor_name": "Reddy Castings LLP",
+  "invoice_no": "0060/2026-27",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [
+    "E07"
+   ],
+   "payable_amount_inr": 0.0,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0043",
+   "PO-2026-0041",
+   "GRN-2026-0039"
+  ]
+ },
+ "INV-0044": {
+  "scenario": "qty_over",
+  "vendor_id": "V033",
+  "vendor_name": "Arihant Polymers & Co.",
+  "invoice_no": "0163/2026-27",
+  "final_answer": {
+   "match_status": "partial",
+   "exception_codes": [
+    "E02"
+   ],
+   "payable_amount_inr": 67911.17,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0044",
+   "PO-2026-0042",
+   "GRN-2026-0040"
+  ]
+ },
+ "INV-0045": {
+  "scenario": "no_grn",
+  "vendor_id": "V030",
+  "vendor_name": "Verma Polymers Enterprises",
+  "invoice_no": "INV/VPE/80",
+  "final_answer": {
+   "match_status": "not_matched",
+   "exception_codes": [
+    "E03"
+   ],
+   "payable_amount_inr": 0.0,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0045",
+   "PO-2026-0043"
+  ]
+ },
+ "INV-0046": {
+  "scenario": "clean",
+  "vendor_id": "V022",
+  "vendor_name": "Laxmi Springs & Co.",
+  "invoice_no": "LSC/26-27/0491",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 203752.49,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0046",
+   "PO-2026-0044",
+   "GRN-2026-0041"
+  ]
+ },
+ "INV-0047": {
+  "scenario": "duplicate",
+  "vendor_id": "V026",
+  "vendor_name": "Konkan Steel Traders & Co.",
+  "invoice_no": "KST/26-27/0347",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [
+    "E06"
+   ],
+   "payable_amount_inr": 0.0,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0047",
+   "PO-2026-0045",
+   "GRN-2026-0042"
+  ]
+ },
+ "INV-0048": {
+  "scenario": "duplicate",
+  "vendor_id": "V026",
+  "vendor_name": "Konkan Steel Traders & Co.",
+  "invoice_no": "KST/26-27/0347",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [
+    "E06"
+   ],
+   "payable_amount_inr": 0.0,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0048",
+   "PO-2026-0045",
+   "GRN-2026-0042"
+  ]
+ },
+ "INV-0049": {
+  "scenario": "under_billed",
+  "vendor_id": "V019",
+  "vendor_name": "Vishwakarma Fasteners & Co.",
+  "invoice_no": "0314/2026-27",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 139336.83,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0049",
+   "PO-2026-0046",
+   "GRN-2026-0043"
+  ]
+ },
+ "INV-0050": {
+  "scenario": "no_grn",
+  "vendor_id": "V055",
+  "vendor_name": "Ganesh Auto Electricals & Co.",
+  "invoice_no": "INV/GAE/459",
+  "final_answer": {
+   "match_status": "not_matched",
+   "exception_codes": [
+    "E03"
+   ],
+   "payable_amount_inr": 0.0,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0050",
+   "PO-2026-0047"
+  ]
+ },
+ "INV-0051": {
+  "scenario": "multi_grn",
+  "vendor_id": "V048",
+  "vendor_name": "Tirupati Polymers LLP",
+  "invoice_no": "INV/TPL/549",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 185281.71,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0051",
+   "PO-2026-0048",
+   "GRN-2026-0044",
+   "GRN-2026-0045"
+  ]
+ },
+ "INV-0052": {
+  "scenario": "price_high",
+  "vendor_id": "V055",
+  "vendor_name": "Ganesh Auto Electricals & Co.",
+  "invoice_no": "GAE-00460",
+  "final_answer": {
+   "match_status": "partial",
+   "exception_codes": [
+    "E01"
+   ],
+   "payable_amount_inr": 518378.55,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0052",
+   "PO-2026-0049",
+   "GRN-2026-0046"
+  ]
+ },
+ "INV-0053": {
+  "scenario": "clean",
+  "vendor_id": "V056",
+  "vendor_name": "Sahyadri Steel Traders LLP",
+  "invoice_no": "0153/2026-27",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 1140764.06,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0053",
+   "PO-2026-0050",
+   "GRN-2026-0047"
+  ]
+ },
+ "INV-0054": {
+  "scenario": "multi_grn",
+  "vendor_id": "V020",
+  "vendor_name": "Gupta Engineering Pvt. Ltd.",
+  "invoice_no": "GEP/26-27/0086",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 115762.43,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0054",
+   "PO-2026-0051",
+   "GRN-2026-0048",
+   "GRN-2026-0049"
+  ]
+ },
+ "INV-0055": {
+  "scenario": "no_po",
+  "vendor_id": "V007",
+  "vendor_name": "Konkan Steel Traders Pvt Ltd",
+  "invoice_no": "0268/2026-27",
+  "final_answer": {
+   "match_status": "not_matched",
+   "exception_codes": [
+    "E03"
+   ],
+   "payable_amount_inr": 0.0,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0055"
+  ]
+ },
+ "INV-0056": {
+  "scenario": "price_and_qty",
+  "vendor_id": "V054",
+  "vendor_name": "Vishwakarma Steel Traders Industries",
+  "invoice_no": "INV/VST/337",
+  "final_answer": {
+   "match_status": "partial",
+   "exception_codes": [
+    "E01",
+    "E02"
+   ],
+   "payable_amount_inr": 129354.8,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0056",
+   "PO-2026-0053",
+   "GRN-2026-0050"
+  ]
+ },
+ "INV-0057": {
+  "scenario": "clean",
+  "vendor_id": "V039",
+  "vendor_name": "Shree Sai Bearings Industries",
+  "invoice_no": "0085/2026-27",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 447513.8,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0057",
+   "PO-2026-0054",
+   "GRN-2026-0051"
+  ]
+ },
+ "INV-0058": {
+  "scenario": "clean",
+  "vendor_id": "V054",
+  "vendor_name": "Vishwakarma Steel Traders Industries",
+  "invoice_no": "VST-00341",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 41468.03,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0058",
+   "PO-2026-0055",
+   "GRN-2026-0052"
+  ]
+ },
+ "INV-0059": {
+  "scenario": "qty_over",
+  "vendor_id": "V045",
+  "vendor_name": "Deccan Precision Works Pvt Ltd",
+  "invoice_no": "INV/DPW/317",
+  "final_answer": {
+   "match_status": "partial",
+   "exception_codes": [
+    "E02"
+   ],
+   "payable_amount_inr": 92489.2,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0059",
+   "PO-2026-0056",
+   "GRN-2026-0053"
+  ]
+ },
+ "INV-0060": {
+  "scenario": "blocked_price",
+  "vendor_id": "V029",
+  "vendor_name": "Patel Bearings Pvt Ltd",
+  "invoice_no": "0643/2026-27",
+  "final_answer": {
+   "match_status": "partial",
+   "exception_codes": [
+    "E01",
+    "E07"
+   ],
+   "payable_amount_inr": 0.0,
+   "tax_type": "CGST_SGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0060",
+   "PO-2026-0057",
+   "GRN-2026-0054"
+  ]
+ },
+ "INV-0061": {
+  "scenario": "no_text",
+  "vendor_id": "V053",
+  "vendor_name": "Shivam Precision Works LLP",
+  "invoice_no": "SPW-00658",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 335218.36,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0061",
+   "PO-2026-0058",
+   "GRN-2026-0055"
+  ]
+ },
+ "INV-0062": {
+  "scenario": "clean",
+  "vendor_id": "V012",
+  "vendor_name": "Annapurna Precision Works & Co.",
+  "invoice_no": "APW-00682",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 208371.66,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0062",
+   "PO-2026-0059",
+   "GRN-2026-0056"
+  ]
+ },
+ "INV-0063": {
+  "scenario": "price_high",
+  "vendor_id": "V045",
+  "vendor_name": "Deccan Precision Works Pvt Ltd",
+  "invoice_no": "INV/DPW/320",
+  "final_answer": {
+   "match_status": "partial",
+   "exception_codes": [
+    "E01"
+   ],
+   "payable_amount_inr": 330823.94,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0063",
+   "PO-2026-0060",
+   "GRN-2026-0057"
+  ]
+ },
+ "INV-0064": {
+  "scenario": "clean",
+  "vendor_id": "V049",
+  "vendor_name": "Narmada Castings & Co.",
+  "invoice_no": "0680/2026-27",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [],
+   "payable_amount_inr": 92615.34,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0064",
+   "PO-2026-0061",
+   "GRN-2026-0058"
+  ]
+ },
+ "INV-0065": {
+  "scenario": "blocked",
+  "vendor_id": "V052",
+  "vendor_name": "Ganesh Auto Components & Co.",
+  "invoice_no": "0461/2026-27",
+  "final_answer": {
+   "match_status": "matched",
+   "exception_codes": [
+    "E07"
+   ],
+   "payable_amount_inr": 0.0,
+   "tax_type": "IGST",
+   "gstin_valid": true
+  },
+  "citations": [
+   "INV-0065",
+   "PO-2026-0062",
+   "GRN-2026-0059"
+  ]
+ }
+}

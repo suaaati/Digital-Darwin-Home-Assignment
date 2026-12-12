@@ -1,0 +1,23 @@
+          Laxmi  Springs & Co.
+      Plot 103, Industrial Area, Aurangabad, Maharashtra
+GST No. / जीएसटी नं.:  27MLQCN5178V1Z2     राज्य कोड : 27
+
+              कर चालान (TAX INVOICE)
+
+Bill No / बिल नं. - LSC/26-27/0491     Date : 2026-11-16
+क्रय आदेश संख्या:  PO 2026 0044
+Consignee: Vridhi Components Pvt Ltd, Gat No. 212, Chakan MIDC, Pune 410501
+   Buyer GSTIN: 27AAECV4821M1ZZ  (State Code 27)
+------------------------------------------------------------------------------
+S.No        विवरण                            HSN/SAC     Qty / मात्रा   Rote        GST%        राशि     
+------------------------------------------------------------------------------
+1.          Hex Bolt M10x40 (box 100)        8708        20 pcs      376.54      18%         7530.80  
+2)          Spark Plug SP-9                  87083000    100 Nos     101.77      18%         10177.00 
+3.          Fuel Injector FI-4               8421        60          2582.73     18%         154963.80
+------------------------------------------------------------------------------
+                              कर योग्य मूल्य : 172671.60
+                              केंद्रीय कर (CGST) @ 9%: 15540.44
+                              SGST @ 9%: 15540.44
+                              Invoice Total (INR): 203752.49
+
+Goods once sold will not be taken back.  Authorised Signatory
