@@ -6,7 +6,7 @@ labels). Output: one JSON object with `doc_type`, `payment_mode`, `vendor_name`,
 
 **Model.** [Qwen/Qwen3-0.6B](https://huggingface.co/Qwen/Qwen3-0.6B) fine-tuned with LoRA on a free Colab T4 (fp16).
 
-**Fine-tuned model on Hugging Face:** https://huggingface.co/<your-hf-username>/qwen3-0.6b-gst-invoice-header
+**Fine-tuned model on Hugging Face:** https://huggingface.co/suaaati/qwen3-0.6b-gst-invoice-header
 
 ## 1. Results
 
